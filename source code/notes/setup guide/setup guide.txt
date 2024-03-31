@@ -1,0 +1,20 @@
+Hello, to setup Bizarre Engine 2 and startup the engine follow the next instructions:
+
+1) Copy this code bellow:
+
+///		Bizarre Engine 2 boot
+	
+be_init();
+instance_create_depth(0, 0, BE_DELTA_TIME_DATA_DEPTH,	BE_DELTA_TIME);
+instance_create_depth(0, 0, BE_DISPLAY_DATA_DEPTH,		BE_DISPLAY_DATA);
+instance_create_depth(0, 0, BE_TRANSITION_DEPTH,		BE_TRANSITION);
+	
+///
+
+2) Open your init room, go to inspctor and find "Creation Code" and click this option.
+3) Paste the copied code in the "Creation Code" script, close the code and thats it, now the engine is initizalized.
+
+
+NOTE: If you dont need some module just comment or delete the line, do this action by your own risk.
+
+Have Fun, BRUNOO1545.

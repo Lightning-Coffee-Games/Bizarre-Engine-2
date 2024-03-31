@@ -1,0 +1,31 @@
+// SAFE REMOVE: This code has no Bizarre Engine 2 dependencies.
+
+/// @description						Draw rainbow background using HSV.
+/// @param {Real}						_bg_x								X position.
+/// @param {Real}						_bg_y								Y position.
+/// @param {Real}						_bg_w								Width position.
+/// @param {Real}						_bg_h								Height position.
+/// @param {Real}						_bg_hue_speed						Transition animation between hue_min and hue_max (by default increment).
+/// @param {Real}						_bg_hue_start_value					HSV HUE start value of animation.
+/// @param {Real}						_bg_hue_min_value					HSV HUE minimum value of animation.
+/// @param {Real}						_bg_hue_max_value					HSV HUE maximum value of animation.
+/// @param {Real}						_bg_hue_secondary_value				Value of difference between hue_start.
+/// @param {Real}						_bg_saturation_value				HSV Saturation value.
+/// @param {Real}						_bg_value							HSV value.
+/// @param {Bool}						_bg_outline							Enable outline mode.
+/// @return {Undefined}
+
+function be_draw_rainbow(_bg_x, _bg_y, _bg_w, _bg_h, _bg_hue_speed, _bg_hue_start_value = 0, _bg_hue_min_value = 0, _bg_hue_max_value = 256, _bg_hue_secondary_value = 32, _bg_saturation_value = 256, _bg_value = 256, _bg_outline = false){
+	
+	static _bg_hue_current_value = _bg_hue_start_value;
+	static _bg_hue_current_value2 = _bg_hue_start_value - _bg_hue_secondary_value;
+	
+	if (_bg_hue_current_value >= _bg_hue_max_value) then _bg_hue_current_value = _bg_hue_min_value; else _bg_hue_current_value += abs(_bg_hue_speed) * DELTA;
+	if (_bg_hue_current_value2 >= _bg_hue_max_value) then _bg_hue_current_value2 = _bg_hue_min_value; else _bg_hue_current_value2 += abs(_bg_hue_speed) * DELTA;
+	
+	var _color1, _color2;
+	_color1 = make_color_hsv(_bg_hue_current_value, _bg_saturation_value, _bg_value);
+	_color2 = make_color_hsv(_bg_hue_current_value2, _bg_saturation_value, _bg_value);
+	
+	draw_rectangle_color(_bg_x, _bg_y, _bg_w, _bg_h, _color1, _color2, _color2, _color1, _bg_outline);
+}

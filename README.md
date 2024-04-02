@@ -13,7 +13,7 @@
         <div align="left">
             <p>Don't know how to start? no problem, here's a few steps to install Bizarre Engine 2</p>
             <details>
-                <summary>Installing package</summary>
+                <summary>Installing as package</summary>
                 <ol>
                     <li>Open the <a href="https://github.com/Coffee-Mug-Games/Bizarre-Engine-2/releases">releases</a> to download the last version.</li>
                     <li>Locate <code>BizarreEngine2.yymps</code> and download the file.</li>
@@ -24,7 +24,7 @@
                 </ol>
             </details>
             <details>
-                <summary>Installing project</summary>
+                <summary>Installing as project</summary>
                 <ol>
                     <li>Open the <a href="https://github.com/Coffee-Mug-Games/Bizarre-Engine-2/releases">releases</a> to download the last version.</li>
                     <li>Locate <code>Source Code.zip</code> and download the file.</li>

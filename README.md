@@ -11,7 +11,7 @@
         <h1>HOW TO INSTALL</h1>
         <br>
         <div align="left">
-            <p>Don't know how to start? no problem, here's a few steps to install Bizarre Engine 2</p>
+            <p>Don't know how to start? no problem, here's a few options to install Bizarre Engine 2</p>
             <details>
                 <summary>Installing as package</summary>
                 <ol>

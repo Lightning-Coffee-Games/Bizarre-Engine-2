@@ -1,6 +1,6 @@
 <div align="center">
     <div>
-        <img align="center" src=".pagedata/be_engine_2.png">
+        <img align="center" src="_pagedata/be_engine_2.png">
         <br>
         <br>
         <br>

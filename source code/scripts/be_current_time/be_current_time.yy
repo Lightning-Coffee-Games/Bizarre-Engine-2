@@ -1,12 +1,12 @@
 {
   "$GMScript":"",
-  "%Name":"be_ease_linear",
+  "%Name":"be_current_time",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"be_ease_linear",
+  "name":"be_current_time",
   "parent":{
-    "name":"effects",
-    "path":"folders/Bizarre Engine 2/scripts/effects.yy",
+    "name":"other",
+    "path":"folders/Bizarre Engine 2/scripts/other.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

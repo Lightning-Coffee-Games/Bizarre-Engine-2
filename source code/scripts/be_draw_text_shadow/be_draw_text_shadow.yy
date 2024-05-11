@@ -1,12 +1,12 @@
 {
   "$GMScript":"",
-  "%Name":"be_ease_in",
+  "%Name":"be_draw_text_shadow",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"be_ease_in",
+  "name":"be_draw_text_shadow",
   "parent":{
-    "name":"effects",
-    "path":"folders/Bizarre Engine 2/scripts/effects.yy",
+    "name":"draw",
+    "path":"folders/Bizarre Engine 2/scripts/draw.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

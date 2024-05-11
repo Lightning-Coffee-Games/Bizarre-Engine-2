@@ -36,8 +36,7 @@ if (_value > 0)
 				break;
 				
 				default:
-					_current_text = "";
-					be_show_error( "Current debug level is greater than 3");
+					_current_text = $"ERROR: invalid debug level value [{_value}].";
 				break;
 			}
 		

@@ -5,16 +5,24 @@
 
 function be_init(){
 	
-	#region basic data
+	// Data you can edit
+	
+	#region basic
+	
+		#macro BE_CUSTOM							false	// <-- Set this value to "true" if you customized the base files.
+		#macro BE_DEBUG_LEVEL						3		// <-- This value rounds between 0 and 3, other value will cause an error.
+		#macro BE_MAX_FPS							0		// <-- Set this value to 0 to auto detect display refresh rate, otherwise set the value to a target fps.
+	
+	#endregion
+	
+	// Data you shouldn't edit
+	
+	#region engine
 	
 		#macro BE_NAME								"Bizarre Engine 2"
-		#macro BE_VERSION							"v0.9"
-		#macro BE_CUSTOM							false
-		#macro BE_DEBUG								false
-		#macro BE_DEBUG_LEVEL						3
-		#macro BE_MAX_FPS							0
-		#macro BE_SUPPORT_LINK						"https://www.github.com/brunoo1545"
-	
+		#macro BE_VERSION							"v0.94"
+		#macro BE_SUPPORT_LINK						"https://github.com/Coffee-Mug-Games"
+		
 	#endregion
 	
 	#region references
@@ -61,8 +69,4 @@ function be_init(){
 		
 	#endregion
 	
-	
-	//on start log
-	var _log_bar = "-------------------------------";
-	show_debug_message($"{_log_bar}| {BE_NAME} initialized |{_log_bar}");
 }

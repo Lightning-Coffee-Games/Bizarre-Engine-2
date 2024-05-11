@@ -1,12 +1,12 @@
 {
   "$GMScript":"",
-  "%Name":"be_ease_in_out",
+  "%Name":"be_json_write",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"be_ease_in_out",
+  "name":"be_json_write",
   "parent":{
-    "name":"effects",
-    "path":"folders/Bizarre Engine 2/scripts/effects.yy",
+    "name":"external",
+    "path":"folders/Bizarre Engine 2/scripts/external.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

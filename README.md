@@ -1,5 +1,5 @@
 <div align="center">
-    <div>
+    <div id="home">
         <img align="center" src="_pagedata/be_engine_2.png">
         <br>
         <br>
@@ -7,11 +7,11 @@
         <p>Welcome to Bizarre Engine 2 main repository (^^), an open source engine to Gamemaker (v2024.2.0.132 and above)</p>
         <br>
     </div>
-    <div>
+    <div id="howto">
         <h1>HOW TO IMPORT</h1>
         <br>
         <div align="left">
-            <p>Don't know how to start? no problem, here's a few options to install Bizarre Engine 2</p>
+            <p>Don't know how to start? No problem, here's a few options to import Bizarre Engine 2</p>
             <details>
                 <summary>Importing as package</summary>
                 <ol>
@@ -33,6 +33,11 @@
                     <li>Have fun (It's obligatory, there's no turning back).</li>
                 </ol>
             </details>
+            <br>
+            <p>Still having issues because you don't know witch one use? Please, visit <a href="#helpimnew">this section</a>.</p>
         </div>
+    </div>
+    <div id="helpimnew">
+        <p>What are you looking for?</p>
     </div>
 </div>

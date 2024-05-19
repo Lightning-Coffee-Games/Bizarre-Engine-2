@@ -34,10 +34,10 @@
                 </ol>
             </details>
             <br>
-            <p>Still having issues because you don't know witch one use? Please, visit <a href="#helpimnew">this section</a>.</p>
+            <p>Still having issues because you don't know witch one use? Please, visit <a href="#pleasesomebodyhelpmeimnew">this section</a>.</p>
         </div>
     </div>
-    <div id="helpimnew">
+    <div id="pleasesomebodyhelpmeimnew">
         <p>What are you looking for?</p>
     </div>
 </div>

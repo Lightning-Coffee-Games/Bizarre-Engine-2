@@ -19,5 +19,5 @@ function be_reporter(_file, _description, _reference = object_get_name(object_in
 	file_text_writeln(_file_result);
 	file_text_close(_file_result);
 	
-	if (_use_counter)_msg_counter++;
+	if (_use_counter) _msg_counter++;
 }

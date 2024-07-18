@@ -10,5 +10,5 @@ function be_throw_error(_inner_text = "No description provied", _reference = obj
 	_error = $"Oh no!\nA {BE_ENGINE_INTERNAL_NAME} error has ocurred\n\n\nDescription: {_inner_text}. \nReference: {_reference}\n\n\n{BE_ENGINE_INTERNAL_ADDITIONAL}";
 	_error_log = "\n-----------------------------------------\n";
 	
-	if !(_debug_log)show_message_async(_error) else show_debug_message($"{_error_log}{_error}{_error_log}");
+	if !(_debug_log) show_message_async(_error) else show_debug_message($"{_error_log}{_error}{_error_log}");
 }

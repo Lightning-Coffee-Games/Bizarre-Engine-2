@@ -1,5 +1,5 @@
 {
-  "$GMScript":"",
+  "$GMScript":"v1",
   "%Name":"be_draw_rainbow_transient",
   "isCompatibility":false,
   "isDnD":false,

@@ -8,20 +8,19 @@ draw_set_halign(fa_left);
 
 var _info_1, _info_2, _info_3, _info_4, _info_5;
 _info_1 = $"FPS: {fps} [{fps_real}]";
-_info_2 = $"Delta: {DELTA} @ {display_get_frequency()}Hz";
-_info_3 = $"Display: {display_get_width()}x{display_get_height()}";
+_info_2 = $"Delta: {BE_DELTA} [{BE_PROJECT_BASE_FPS}]";
+_info_3 = $"Display: {display_get_width()}x{display_get_height()} @ {be_display_get_fps(DISPLAY_GET.SCREEN_FREQUENCY)}Hz";
 _info_4 = $"Scene: {display_get_gui_width()}x{display_get_gui_height()}";
 _info_5 = $"Window: {window_get_width()}x{window_get_height()}";
 
-var _x, _y, _sep, _value, _current_text;
+var _x, _y, _sep, _current_text;
 _x = 32;
 _y = 32;
 _sep = 2;
-_value = BE_DEBUG_LEVEL;
 
-if (_value > 0)
+if (display_value > 0)
 	{	
-		switch (_value)
+		switch (display_value)
 			{	
 				case 1:
 					_current_text = $"{_info_1}";
@@ -36,7 +35,7 @@ if (_value > 0)
 				break;
 				
 				default:
-					_current_text = $"ERROR: invalid debug level value [{_value}].";
+					_current_text = $"ERROR: invalid debug level value [{display_value}].";
 				break;
 			}
 		

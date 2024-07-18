@@ -1,5 +1,5 @@
 {
-  "$GMScript":"",
+  "$GMScript":"v1",
   "%Name":"be_draw_menu_transformed",
   "isCompatibility":false,
   "isDnD":false,

@@ -1,5 +1,3 @@
-// SAFE REMOVE: This code has no Bizarre Engine 2 dependencies.
-
 /// @description						Draw a basic menu.
 /// @param {Real}						_text_x								X display position.
 /// @param {Real}						_text_y								Y display position.

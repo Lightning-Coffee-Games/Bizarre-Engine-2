@@ -1,5 +1,5 @@
 {
-  "$GMScript":"",
+  "$GMScript":"v1",
   "%Name":"be_draw_scanlines",
   "isCompatibility":false,
   "isDnD":false,

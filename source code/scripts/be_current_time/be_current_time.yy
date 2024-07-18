@@ -1,5 +1,5 @@
 {
-  "$GMScript":"",
+  "$GMScript":"v1",
   "%Name":"be_current_time",
   "isCompatibility":false,
   "isDnD":false,

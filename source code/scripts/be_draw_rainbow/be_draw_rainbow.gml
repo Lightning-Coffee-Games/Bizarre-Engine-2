@@ -1,5 +1,3 @@
-// SAFE REMOVE: This code has no Bizarre Engine 2 dependencies.
-
 /// @description						Draw rainbow background using HSV.
 /// @param {Real}						_bg_x								X position.
 /// @param {Real}						_bg_y								Y position.
@@ -20,8 +18,8 @@ function be_draw_rainbow(_bg_x, _bg_y, _bg_w, _bg_h, _bg_hue_speed, _bg_hue_star
 	static _bg_hue_current_value = _bg_hue_start_value;
 	static _bg_hue_current_value2 = _bg_hue_start_value - _bg_hue_secondary_value;
 	
-	if (_bg_hue_current_value >= _bg_hue_max_value) then _bg_hue_current_value = _bg_hue_min_value; else _bg_hue_current_value += abs(_bg_hue_speed) * DELTA;
-	if (_bg_hue_current_value2 >= _bg_hue_max_value) then _bg_hue_current_value2 = _bg_hue_min_value; else _bg_hue_current_value2 += abs(_bg_hue_speed) * DELTA;
+	if (_bg_hue_current_value >= _bg_hue_max_value) _bg_hue_current_value = _bg_hue_min_value; else _bg_hue_current_value += abs(_bg_hue_speed) * BE_DELTA;
+	if (_bg_hue_current_value2 >= _bg_hue_max_value) _bg_hue_current_value2 = _bg_hue_min_value; else _bg_hue_current_value2 += abs(_bg_hue_speed) * BE_DELTA;
 	
 	var _color1, _color2;
 	_color1 = make_color_hsv(_bg_hue_current_value, _bg_saturation_value, _bg_value);

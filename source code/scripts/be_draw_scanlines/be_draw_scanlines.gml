@@ -1,5 +1,3 @@
-// SAFE REMOVE: This code has no Bizarre Engine 2 dependencies.
-
 /// @description						Make scanlines effect.
 /// @param {Real}						_ammount								Ammount of lines.
 /// @param {Real}						_x										X position.

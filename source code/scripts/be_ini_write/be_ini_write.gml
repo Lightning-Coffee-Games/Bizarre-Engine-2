@@ -1,5 +1,3 @@
-// WARNING REMOVE: This code has no Bizarre Engine 2 dependencies, but some code uses this function.
-
 /// @description						Easy write ini function using one line.
 /// @param {String}						_file								File location to write.
 /// @param {Bool}						_is_real_value						Specify if data is real type.

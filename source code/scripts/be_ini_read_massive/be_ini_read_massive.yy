@@ -1,5 +1,5 @@
 {
-  "$GMScript":"",
+  "$GMScript":"v1",
   "%Name":"be_ini_read_massive",
   "isCompatibility":false,
   "isDnD":false,

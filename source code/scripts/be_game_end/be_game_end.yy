@@ -1,9 +1,9 @@
 {
-  "$GMScript":"",
-  "%Name":"be_show_error",
+  "$GMScript":"v1",
+  "%Name":"be_game_end",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"be_show_error",
+  "name":"be_game_end",
   "parent":{
     "name":"other",
     "path":"folders/Bizarre Engine 2/scripts/other.yy",

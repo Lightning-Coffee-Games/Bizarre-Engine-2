@@ -1,5 +1,5 @@
 {
-  "$GMScript":"",
+  "$GMScript":"v1",
   "%Name":"be_draw_rainbow_radius",
   "isCompatibility":false,
   "isDnD":false,

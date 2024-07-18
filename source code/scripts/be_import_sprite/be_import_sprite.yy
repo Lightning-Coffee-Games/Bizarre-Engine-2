@@ -1,5 +1,5 @@
 {
-  "$GMScript":"",
+  "$GMScript":"v1",
   "%Name":"be_import_sprite",
   "isCompatibility":false,
   "isDnD":false,

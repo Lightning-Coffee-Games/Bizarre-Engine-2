@@ -1,5 +1,5 @@
 {
-  "$GMRoom":"",
+  "$GMRoom":"v1",
   "%Name":"init_room",
   "creationCodeFile":"rooms/init_room/RoomCreationCode.gml",
   "inheritCode":false,

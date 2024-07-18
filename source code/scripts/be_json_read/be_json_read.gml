@@ -1,5 +1,5 @@
 /// @description						Load a JSON file and return the content.
-/// @param {String}						_filename						JSON filename.
+/// @param {String}						_filename						JSON file to read from.
 /// @return {Any}
 
 function be_json_read(_filename){

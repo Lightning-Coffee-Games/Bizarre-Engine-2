@@ -1,5 +1,3 @@
-// SAFE REMOVE: This code has no Bizarre Engine 2 dependencies.
-
 /// @description						Draw rainbow background using HSV.
 /// @param {Real}						_bg_x								X position.
 /// @param {Real}						_bg_y								Y position.
@@ -19,8 +17,8 @@ function be_draw_rainbow_transient(_bg_x, _bg_y, _bg_w, _bg_h, _bg_hue_speed, _b
 	static _bg_hue_current_value = _bg_hue_start_value;
 	static _current_status = RAINBOW_STATE.NONE;
 	
-	if (_bg_hue_current_value >= _bg_hue_max_value) then _current_status = RAINBOW_STATE.DECREASE;
-	if (_bg_hue_current_value <= _bg_hue_min_value) then _current_status = RAINBOW_STATE.INCREASE;
+	if (_bg_hue_current_value >= _bg_hue_max_value) _current_status = RAINBOW_STATE.DECREASE;
+	if (_bg_hue_current_value <= _bg_hue_min_value) _current_status = RAINBOW_STATE.INCREASE;
 	
 	switch (_current_status)
 		{
@@ -31,11 +29,11 @@ function be_draw_rainbow_transient(_bg_x, _bg_y, _bg_w, _bg_h, _bg_hue_speed, _b
 			break;
 			
 			case RAINBOW_STATE.INCREASE:
-				_bg_hue_current_value += abs(_bg_hue_speed) * DELTA;
+				_bg_hue_current_value += abs(_bg_hue_speed) * BE_DELTA;
 			break;
 			
 			case RAINBOW_STATE.DECREASE:
-				_bg_hue_current_value -= abs(_bg_hue_speed) * DELTA;
+				_bg_hue_current_value -= abs(_bg_hue_speed) * BE_DELTA;
 			break;
 			
 			case RAINBOW_STATE.RESTART:

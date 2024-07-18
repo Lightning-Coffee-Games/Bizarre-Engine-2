@@ -1,5 +1,5 @@
 {
-  "$GMScript":"",
+  "$GMScript":"v1",
   "%Name":"be_ini_read",
   "isCompatibility":false,
   "isDnD":false,

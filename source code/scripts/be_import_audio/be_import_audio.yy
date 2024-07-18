@@ -1,5 +1,5 @@
 {
-  "$GMScript":"",
+  "$GMScript":"v1",
   "%Name":"be_import_audio",
   "isCompatibility":false,
   "isDnD":false,

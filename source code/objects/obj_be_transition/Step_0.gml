@@ -1,8 +1,8 @@
 /// @description switch states
 
 var _transition_speed, _transition_speed_alpha;
-_transition_speed = transition_speed * DELTA;
-_transition_speed_alpha = transition_speed * DELTA;
+_transition_speed = transition_speed * BE_DELTA;
+_transition_speed_alpha = transition_speed * BE_DELTA;
 
 switch (transition_state)
 	{

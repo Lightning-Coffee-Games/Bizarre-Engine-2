@@ -1,5 +1,3 @@
-// WARNING REMOVE: This code has no Bizarre Engine 2 dependencies, but some code uses this function.
-
 /// @description						Display a Bizarre Engine 2 log message.
 /// @param {String}						_description						Description to show.
 /// @param {String}						_reference							Object reference.
@@ -12,9 +10,9 @@ function be_log_here(_description = "No description provied", _reference = objec
 	
 	var _msg_title, _msg, _msg_output;
 	_msg_title = "Bizarre log here";
-	_msg = $"{_msg_title}: \n\n\nReference: {_reference}\nDescription: {_description}.\nMessage Count: {_msg_counter}\n\n\n{BE_NAME} {BE_VERSION}";
+	_msg = $"{_msg_title}: \n\n\nReference: {_reference}\nDescription: {_description}.\nMessage Count: {_msg_counter}\n\n\n{BE_ENGINE_INTERNAL_NAME} {BE_ENGINE_INTERNAL_VERSION}";
 	_msg_output = $"[{_msg_counter}] {_msg_title} > [{_reference}]: {_description}.";
 	
-	if !(_output_log) then show_message_async(_msg) else show_debug_message($"{_msg_output}");
+	if !(_output_log) show_message_async(_msg) else show_debug_message(_msg_output);
 	_msg_counter++;
 }

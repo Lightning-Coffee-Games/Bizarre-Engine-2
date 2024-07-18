@@ -1,5 +1,3 @@
-// UNSAFE REMOVE: Main code to Bizarre Engine 2 dependencies.
-
 /// @description								Start engine macros and variables, add this function inside the Creation Code of the launch room.
 /// @return {Undefined}
 
@@ -7,21 +5,32 @@ function be_init(){
 	
 	// Data you can edit
 	
-	#region basic
-	
-		#macro BE_CUSTOM							false	// <-- Set this value to "true" if you customized the base files.
-		#macro BE_DEBUG_LEVEL						3		// <-- This value rounds between 0 and 3, other value will cause an error.
-		#macro BE_MAX_FPS							0		// <-- Set this value to 0 to auto detect display refresh rate, otherwise set the value to a target fps.
-	
+	#region basic configuration
+		
+		// Debug
+		#macro BE_DEBUG_LEVEL						0		// <-- This value rounds between 0 and 3, other value will cause an error.
+		#macro BE_SHOW_EXCEPTION_FULL				false	// <-- Set this value to "true" if you want a full-dialog error message (set this value true only for debug porpuses).
+		
+		// FPS and Delta time
+		#macro BE_USE_DELTA_TIME					true	// <-- Set this value to "false" to disable Delta time (this will return 1 forever).
+		#macro BE_MAX_FPS							0		// <-- Set this value to 0 to auto detect display refresh rate, otherwise set the value to a target fps, negative values will turn into positives (this value can be modifyed using be_display_set_fps function).
+		#macro BE_PROJECT_BASE_FPS					60		// <-- Set this value to the current project fps (Gamemakers default: 60).
+		
+		// Custom engine configs
+		#macro BE_CUSTOM_ENGINE						false	// <-- Set this value to "true" if you want to make an engine based on Bizarre Engine 2.
+		#macro BE_CUSTOM_ENGINE_NAME				""		// <-- Set a name of your custom engine based on Bizarre Engine 2.
+		#macro BE_CUSTOM_ENGINE_VERSION				"v1.0"	// <-- Set a custom version number of your custom engine based on Bizarre Engine 2.
+		#macro BE_CUSTOM_ENGINE_SUPPORT_LINK		""		// <-- Set a custom support link of your custom engine based on Bizarre Engine 2.
+		
 	#endregion
 	
 	// Data you shouldn't edit
 	
-	#region engine
-	
+	#region engine data
+		
 		#macro BE_NAME								"Bizarre Engine 2"
-		#macro BE_VERSION							"v0.94"
-		#macro BE_SUPPORT_LINK						"https://github.com/Coffee-Mug-Games"
+		#macro BE_VERSION							"v1.0"
+		#macro BE_SUPPORT_LINK						"https://github.com/Coffee-Mug-Games/Bizarre-Engine-2/"
 		
 	#endregion
 	
@@ -32,6 +41,7 @@ function be_init(){
 		#macro BE_DELTA_TIME						obj_be_delta_time
 		#macro BE_DISPLAY_DATA						obj_be_display_data
 		#macro BE_TRANSITION						obj_be_transition
+		#macro BE_EXCEPTION							obj_be_exception
 	
 	#endregion
 	
@@ -67,6 +77,31 @@ function be_init(){
 			RESTART
 		}
 		
+	#endregion
+	
+	#region screen values
+		
+		enum DISPLAY_MODE {
+			WINDOWED,
+			BORDERLESS,
+			BORDERLESS_SYSTEM,
+			FULLSCREEN
+		}
+		
+		enum DISPLAY_GET {
+			SCREEN_FREQUENCY,
+			GAME_SPEED
+		}
+		
+	#endregion
+	
+	#region internal ref
+		
+		#macro BE_ENGINE_INTERNAL_NAME				(BE_CUSTOM_ENGINE) ? BE_CUSTOM_ENGINE_NAME : BE_NAME
+		#macro BE_ENGINE_INTERNAL_VERSION			(BE_CUSTOM_ENGINE) ? BE_CUSTOM_ENGINE_VERSION : BE_VERSION
+		#macro BE_ENGINE_INTERNAL_SUPPORT_LINK		(BE_CUSTOM_ENGINE) ? BE_CUSTOM_ENGINE_SUPPORT_LINK : BE_SUPPORT_LINK
+		#macro BE_ENGINE_INTERNAL_ADDITIONAL		(BE_CUSTOM_ENGINE) ? $"{BE_CUSTOM_ENGINE_NAME} based on {BE_NAME} {BE_VERSION}" : $"{BE_NAME} {BE_VERSION}"
+	
 	#endregion
 	
 }

@@ -1,5 +1,5 @@
 {
-  "$GMScript":"",
+  "$GMScript":"v1",
   "%Name":"be_log_here",
   "isCompatibility":false,
   "isDnD":false,

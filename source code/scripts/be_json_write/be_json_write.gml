@@ -1,5 +1,5 @@
 /// @description						Save an struct as JSON file.
-/// @param {String}						_filename						JSON filename.
+/// @param {String}						_filename						JSON file to save as.
 /// @param {Struct}						_struct							Current struct to save.
 /// @return {Undefined}
 

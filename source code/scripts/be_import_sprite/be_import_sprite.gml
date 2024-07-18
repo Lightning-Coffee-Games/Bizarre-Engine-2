@@ -1,7 +1,5 @@
-// UNSAFE REMOVE: This code has Bizarre Engine 2 dependencies.
-
 /// @description						Import external file as sprite.
-/// @param {String}						_file									Image file to load as sprite.
+/// @param {String}						_file									Image file to load from.
 /// @param {Real}						_sprite_index							Sprite index (Optional, default: 0).
 /// @param {Real}						_sprite_origin_x						Sprite X origin (Optional, default: 0).
 /// @param {Real}						_sprite_origin_y						Sprite Y origin (Optional, default: 0).
@@ -15,7 +13,7 @@ function be_import_sprite(_file, _sprite_index = 0, _sprite_origin_x = 0, _sprit
 	if !(file_exists(_file))
 		{
 			_result = BE_NO_TEXTURE;
-			be_show_error($"can't find the sprite file [{_file}]");
+			be_throw_error($"can't find the sprite file [{_file}]");
 		}
 	else
 		{

@@ -1,5 +1,5 @@
 {
-  "$GMScript":"",
+  "$GMScript":"v1",
   "%Name":"be_play_sound_random",
   "isCompatibility":false,
   "isDnD":false,

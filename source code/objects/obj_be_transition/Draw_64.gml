@@ -7,7 +7,7 @@ switch (transition_style)
 		case TRANSITION_STYLE.TO_RIGHT:
 		case TRANSITION_STYLE.TO_LEFT:
 			_x = transition_x;
-			_y = 0 - transition_offset;
+			_y = -transition_offset;
 			_w = transition_w;
 			_h = display_get_gui_height() + transition_offset;
 			
@@ -16,7 +16,7 @@ switch (transition_style)
 		
 		case TRANSITION_STYLE.DISAPPEAR:
 			_x = transition_x_start;
-			_y = 0 - transition_offset;
+			_y = -transition_offset;
 			_w = transition_w_end;
 			_h = display_get_gui_height() + transition_offset;
 			

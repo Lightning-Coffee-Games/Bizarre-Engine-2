@@ -1,5 +1,5 @@
 {
-  "$GMScript":"",
+  "$GMScript":"v1",
   "%Name":"be_draw_text_shadow",
   "isCompatibility":false,
   "isDnD":false,

@@ -1,5 +1,3 @@
-// SAFE REMOVE: This code has no Bizarre Engine 2 dependencies.
-
 /// @description						Make scanlines effect.
 /// @param {Real}						_x										X position.
 /// @param {Real}						_y										Y position.
@@ -15,5 +13,4 @@ function be_draw_text_shadow(_x, _y, _string, _sep_x = 3, _sep_y = _sep_x, _colo
 	
 	draw_text_color(_x + _sep_x, _y + _sep_y, _string, _color_shadow, _color_shadow, _color_shadow, _color_shadow, _alpha);
 	draw_text_color(_x, _y, _string, _color, _color, _color, _color, _alpha);
-
 }

@@ -1,2 +1,2 @@
 /// @description update value
-DELTA = (delta_time / 1000000) * 60; // 60 <-- YOUR PROJECT BASE FPS HERE!
+BE_DELTA = (BE_USE_DELTA_TIME) ? (delta_time / 1000000) * BE_PROJECT_BASE_FPS : 1;

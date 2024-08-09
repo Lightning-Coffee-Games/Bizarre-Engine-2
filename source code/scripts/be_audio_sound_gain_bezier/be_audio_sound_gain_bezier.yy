@@ -1,9 +1,9 @@
 {
   "$GMScript":"v1",
-  "%Name":"be_play_sound_random",
+  "%Name":"be_audio_sound_gain_bezier",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"be_play_sound_random",
+  "name":"be_audio_sound_gain_bezier",
   "parent":{
     "name":"sound",
     "path":"folders/Bizarre Engine 2/scripts/sound.yy",

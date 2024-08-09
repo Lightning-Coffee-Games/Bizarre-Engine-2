@@ -1,6 +1,6 @@
 /// @description						Write massive inis using one line.
 /// @param {String}						_file								File location to write.
-/// @param {Array}						_set_data_array						Specify the ini section, ini key, ini value and if value is Real or String (false if its real), example: arrayName[position] = [section, key, value, is_real_value].
+/// @param {Array[Array]}				_set_data_array						Specify the ini section, ini key, ini value and if value is Real or String (false if its real), example: arrayName[position] = [section, key, value, is_real_value].
 /// @return {Undefined}
 
 function be_ini_write_massive(_file, _set_data_array) {

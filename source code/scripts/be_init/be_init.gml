@@ -8,7 +8,7 @@ function be_init(){
 	#region basic configuration
 		
 		// Debug
-		#macro BE_DEBUG_LEVEL						0		// <-- This value rounds between 0 and 3, other value will cause an error.
+		#macro BE_DEBUG_LEVEL						0		// <-- This value rounds between 0 and 6 (based on DISPLAY_DATA_MODE enum, DISPLAY_DATA_MODE.LIMIT doesn't count as value).
 		#macro BE_SHOW_EXCEPTION_FULL				false	// <-- Set this value to "true" if you want a full-dialog error message (set this value true only for debug porpuses).
 		
 		// FPS and Delta time
@@ -29,7 +29,7 @@ function be_init(){
 	#region engine data
 		
 		#macro BE_NAME								"Bizarre Engine 2"
-		#macro BE_VERSION							"v1.0"
+		#macro BE_VERSION							"v1.1"
 		#macro BE_SUPPORT_LINK						"https://github.com/Coffee-Mug-Games/Bizarre-Engine-2/"
 		
 	#endregion
@@ -42,6 +42,7 @@ function be_init(){
 		#macro BE_DISPLAY_DATA						obj_be_display_data
 		#macro BE_TRANSITION						obj_be_transition
 		#macro BE_EXCEPTION							obj_be_exception
+		#macro BE_AUDIO								obj_be_audio
 	
 	#endregion
 	
@@ -93,6 +94,29 @@ function be_init(){
 			GAME_SPEED
 		}
 		
+		enum DISPLAY_DATA_MODE {
+			NONE,
+			FPS,
+			DELTA,
+			SCREEN,
+			ALL_MODES,
+			CUSTOM,
+			ALL_MODES_CUSTOM,
+			LIMIT
+		}
+		
+	#endregion
+	
+	#region audio
+		
+		enum AUDIO_TRANSITION_TYPE {
+			NONE,
+			EMITTER_GAIN,
+			SOUND_GAIN,
+			EMITTER_GAIN_TRANSITION,
+			SOUND_GAIN_TRANSITION
+		}
+	
 	#endregion
 	
 	#region internal ref

@@ -8,7 +8,7 @@
 /// @param {Real}						_sound_priority						Priority of the audio.
 /// @return {Undefined}
 
-function be_play_sound_random(_emitter, _pitch_value = 1, _pitch_distance = 0.15, _sound_play = false, _sound_index = undefined, _sound_loop = false, _sound_priority = 100){
+function be_audio_play_sound_random(_emitter, _pitch_value = 1, _pitch_distance = 0.15, _sound_play = false, _sound_index = undefined, _sound_loop = false, _sound_priority = 100){
 	
 	randomize();
 	var _random_val = random_range(-_pitch_distance, _pitch_distance) + _pitch_value;

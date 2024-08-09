@@ -18,20 +18,32 @@ _x = 32;
 _y = 32;
 _sep = 2;
 
-if (display_value > 0)
+if !(display_value == DISPLAY_DATA_MODE.NONE)
 	{	
 		switch (display_value)
 			{	
-				case 1:
+				case DISPLAY_DATA_MODE.FPS:
 					_current_text = $"{_info_1}";
 				break;
 		
-				case 2:
-					_current_text = $"{_info_1}\n{_info_2}";
+				case DISPLAY_DATA_MODE.DELTA:
+					_current_text = $"{_info_2}";
 				break;
 		
-				case 3:
+				case DISPLAY_DATA_MODE.SCREEN:
+					_current_text = $"{_info_3}\n{_info_4}\n{_info_5}";
+				break;
+		
+				case DISPLAY_DATA_MODE.ALL_MODES:
 					_current_text = $"{_info_1}\n{_info_2}\n{_info_3}\n{_info_4}\n{_info_5}";
+				break;
+		
+				case DISPLAY_DATA_MODE.CUSTOM:
+					_current_text = $"{display_custom_info}";
+				break;
+		
+				case DISPLAY_DATA_MODE.ALL_MODES_CUSTOM:
+					_current_text = $"{_info_1}\n{_info_2}\n{_info_3}\n{_info_4}\n{_info_5}\n{display_custom_info}";
 				break;
 				
 				default:

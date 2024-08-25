@@ -37,6 +37,7 @@ function be_init(){
 	#region references
 		
 		#macro BE_LOGO								spr_be_logo
+		#macro BE_LOGO_LINEAR						spr_be_logo_linear
 		#macro BE_NO_TEXTURE						spr_be_no_texture
 		#macro BE_DELTA_TIME						obj_be_delta_time
 		#macro BE_DISPLAY_DATA						obj_be_display_data

@@ -34,7 +34,7 @@
                 </ol>
             </details>
             <br>
-            <p>Still having issues because you don't know witch one use? Please, visit <a href="https://coffee-mug-games.github.io/">this section</a>.</p>
+            <p>Still having issues because you don't know witch one use? Please, visit <a href="https://coffee-mug-games.github.io/#blog">this section</a>.</p>
             <!--<p>Still having issues because you don't know witch one use? Please, visit <a href="#pleasesomebodyhelpmeimnew">this section</a>.</p>-->
         </div>
     </div>

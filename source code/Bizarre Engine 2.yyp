@@ -42,7 +42,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.6.2.162",
+    "IDEVersion":"2024.8.0.169",
   },
   "name":"Bizarre Engine 2",
   "resources":[
@@ -59,6 +59,7 @@
     {"id":{"name":"be_audio_play_sound_random","path":"scripts/be_audio_play_sound_random/be_audio_play_sound_random.yy",},},
     {"id":{"name":"be_audio_sound_gain_bezier","path":"scripts/be_audio_sound_gain_bezier/be_audio_sound_gain_bezier.yy",},},
     {"id":{"name":"be_audio_sound_transition_bezier","path":"scripts/be_audio_sound_transition_bezier/be_audio_sound_transition_bezier.yy",},},
+    {"id":{"name":"be_config","path":"scripts/be_config/be_config.yy",},},
     {"id":{"name":"be_current_time","path":"scripts/be_current_time/be_current_time.yy",},},
     {"id":{"name":"be_display_change_mode","path":"scripts/be_display_change_mode/be_display_change_mode.yy",},},
     {"id":{"name":"be_display_get_data","path":"scripts/be_display_get_data/be_display_get_data.yy",},},

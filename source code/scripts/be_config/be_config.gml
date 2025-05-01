@@ -5,7 +5,7 @@ function be_config(){
 
 	// Debug
 	#macro BE_DEBUG_LEVEL						DISPLAY_DATA_MODE.NONE		// <-- Set the debug level using DISPLAY_DATA_MODE enum (DISPLAY_DATA_MODE.LIMIT doesn't count as value).
-	#macro BE_SHOW_EXCEPTION_FULL				true						// <-- Set this value to "true" if you want a full-dialog error message (set this value true only for debug porpuses).
+	#macro BE_SHOW_EXCEPTION_FULL				false						// <-- Set this value to "true" if you want a full-dialog error message (set this value true only for debug porpuses).
 	
 	// FPS and Delta time
 	#macro BE_USE_DELTA_TIME					true						// <-- Set this value to "false" to disable Delta time (this will return 1 forever).

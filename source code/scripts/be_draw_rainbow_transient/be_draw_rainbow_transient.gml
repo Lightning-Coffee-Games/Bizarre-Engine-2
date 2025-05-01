@@ -1,4 +1,4 @@
-/// @description						Draw rainbow background using HSV.
+/// @description						Draw a transient rainbow background using HSV.
 /// @param {Real}						_bg_x								X position.
 /// @param {Real}						_bg_y								Y position.
 /// @param {Real}						_bg_w								Width position.

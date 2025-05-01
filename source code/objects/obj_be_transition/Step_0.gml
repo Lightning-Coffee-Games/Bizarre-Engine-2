@@ -28,6 +28,10 @@ switch (transition_state)
 					case TRANSITION_STYLE.DISAPPEAR:
 						transition_alpha = transition_alpha_start;
 					break;
+					
+					case TRANSITION_STYLE.TRANSPARENT:
+						transition_alpha = 0;
+					break;
 				}
 			
 			transition_state = TRANSITION_STATE.TRANSITION_STARTING;
@@ -48,6 +52,10 @@ switch (transition_state)
 					
 					case TRANSITION_STYLE.DISAPPEAR:
 						transition_alpha = transition_alpha_end;
+					break;
+					
+					case TRANSITION_STYLE.TRANSPARENT:
+						transition_alpha = 0;
 					break;
 				}
 			
@@ -88,6 +96,10 @@ switch (transition_state)
 							{
 								transition_state = TRANSITION_STATE.END;
 							}
+					break;
+					
+					case TRANSITION_STYLE.TRANSPARENT:
+						transition_state = TRANSITION_STATE.END;
 					break;
 				}
 		break;
@@ -147,6 +159,10 @@ switch (transition_state)
 										transition_state = TRANSITION_STATE.NONE;
 									}
 							}
+					break;
+					
+					case TRANSITION_STYLE.TRANSPARENT:
+						transition_state = TRANSITION_STATE.NONE;
 					break;
 				}
 		break;

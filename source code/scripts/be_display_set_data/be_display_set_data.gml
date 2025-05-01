@@ -1,4 +1,4 @@
-/// @description						Set Bizarre Engine 2 display data value using DISPLAY_DATA_MODE.
+/// @description						Set display data value using DISPLAY_DATA_MODE.
 /// @param {Real}						_value								Value to set.
 /// @return {Undefined}
 

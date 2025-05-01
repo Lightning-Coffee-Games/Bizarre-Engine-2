@@ -1,4 +1,4 @@
-/// @description						Randomize the emitter's pitch or play a sound andrandomize the pitch.
+/// @description						Randomize the emitter's pitch or play a sound and then randomize the pitch.
 /// @param {Id.AudioEmitter}			_emitter							The index of emitter.
 /// @param {Real}						_pitch_value						Default or initial pitch value.
 /// @param {Real}						_pitch_distance						Distance between random values, for example, a value of 1 and distance of 0.15 will return a value between 0.85 and 1.15.

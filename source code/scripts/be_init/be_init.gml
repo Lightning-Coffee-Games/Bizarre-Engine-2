@@ -1,4 +1,4 @@
-/// @description								Start engine macros and variables, add this function inside the Creation Code of the launch room, you souldn't edit this data.
+/// @description								Start engine macros and variables, add this function inside the Creation Code of the launch room. You souldn't edit this data.
 /// @return {Undefined}
 
 function be_init(){
@@ -15,6 +15,7 @@ function be_init(){
 		
 		#macro BE_LOGO								spr_be_logo
 		#macro BE_LOGO_LINEAR						spr_be_logo_linear
+		#macro BE_LOGO_SQUARE						spr_be_logo_square
 		#macro BE_NO_TEXTURE						spr_be_no_texture
 		#macro BE_DELTA_TIME						obj_be_delta_time
 		#macro BE_DISPLAY_DATA						obj_be_display_data
@@ -38,7 +39,8 @@ function be_init(){
 		enum TRANSITION_STYLE {
 			TO_RIGHT,
 			TO_LEFT,
-			DISAPPEAR
+			DISAPPEAR,
+			TRANSPARENT
 		}
 		
 		enum TRANSITION_STATE {
@@ -69,7 +71,8 @@ function be_init(){
 		
 		enum DISPLAY_GET {
 			SCREEN_FREQUENCY,
-			GAME_SPEED
+			GAMESPEED_FPS,
+			GAMESPEED_MICROSECONDS
 		}
 		
 		enum DISPLAY_DATA_MODE {

@@ -1,5 +1,5 @@
 {
-  "$GMProject":"",
+  "$GMProject":"v1",
   "%Name":"Bizarre Engine 2",
   "AudioGroups":[
     {"$GMAudioGroup":"","%Name":"audiogroup_default","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
@@ -38,11 +38,12 @@
     {"$GMFolder":"","%Name":"Tile Sets","folderPath":"folders/Tile Sets.yy","name":"Tile Sets","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Timelines","folderPath":"folders/Timelines.yy","name":"Timelines","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
+  "ForcedPrefabProjectReferences":[],
   "IncludedFiles":[],
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.8.1.171",
+    "IDEVersion":"2024.13.1.193",
   },
   "name":"Bizarre Engine 2",
   "resources":[
@@ -120,6 +121,7 @@
     {"id":{"name":"be_transition_set_style","path":"scripts/be_transition_set_style/be_transition_set_style.yy",},},
     {"id":{"name":"be_transition_stop","path":"scripts/be_transition_stop/be_transition_stop.yy",},},
     {"id":{"name":"spr_be_logo_linear","path":"sprites/spr_be_logo_linear/spr_be_logo_linear.yy",},},
+    {"id":{"name":"spr_be_logo_square","path":"sprites/spr_be_logo_square/spr_be_logo_square.yy",},},
     {"id":{"name":"spr_be_logo","path":"sprites/spr_be_logo/spr_be_logo.yy",},},
     {"id":{"name":"spr_be_no_texture","path":"sprites/spr_be_no_texture/spr_be_no_texture.yy",},},
     {"id":{"name":"spr_be_scanline","path":"sprites/spr_be_scanline/spr_be_scanline.yy",},},

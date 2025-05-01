@@ -93,8 +93,9 @@
     {"name":"be_transition_set_style","order":21,"path":"scripts/be_transition_set_style/be_transition_set_style.yy",},
     {"name":"be_transition_stop","order":22,"path":"scripts/be_transition_stop/be_transition_stop.yy",},
     {"name":"spr_be_logo_linear","order":1,"path":"sprites/spr_be_logo_linear/spr_be_logo_linear.yy",},
-    {"name":"spr_be_no_texture","order":2,"path":"sprites/spr_be_no_texture/spr_be_no_texture.yy",},
-    {"name":"spr_be_scanline","order":3,"path":"sprites/spr_be_scanline/spr_be_scanline.yy",},
-    {"name":"spr_be_transition","order":4,"path":"sprites/spr_be_transition/spr_be_transition.yy",},
+    {"name":"spr_be_logo_square","order":2,"path":"sprites/spr_be_logo_square/spr_be_logo_square.yy",},
+    {"name":"spr_be_no_texture","order":3,"path":"sprites/spr_be_no_texture/spr_be_no_texture.yy",},
+    {"name":"spr_be_scanline","order":4,"path":"sprites/spr_be_scanline/spr_be_scanline.yy",},
+    {"name":"spr_be_transition","order":5,"path":"sprites/spr_be_transition/spr_be_transition.yy",},
   ],
 }

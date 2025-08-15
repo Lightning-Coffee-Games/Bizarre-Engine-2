@@ -4,7 +4,7 @@
         <br>
         <br>
         <br>
-        <p>Welcome to Bizarre Engine 2 main repository (^^), an open source engine to Gamemaker (v2024.2.0.132 and above)</p>
+        <p>Welcome to Bizarre Engine 2 main repository (^^), an open source engine to Gamemaker (v2024.13.1.193 and above)</p>
         <br>
     </div>
     <div id="howto">

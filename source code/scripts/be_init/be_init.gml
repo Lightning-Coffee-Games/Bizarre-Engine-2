@@ -6,7 +6,7 @@ function be_init(){
 	#region engine data
 		
 		#macro BE_NAME								"Bizarre Engine 2"
-		#macro BE_VERSION							"v1.2"
+		#macro BE_VERSION							"v1.1"
 		#macro BE_SUPPORT_LINK						"https://github.com/Lightning-Coffee-Games/Bizarre-Engine-2/"
 		
 	#endregion

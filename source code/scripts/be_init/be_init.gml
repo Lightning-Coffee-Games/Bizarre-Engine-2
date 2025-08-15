@@ -6,8 +6,8 @@ function be_init(){
 	#region engine data
 		
 		#macro BE_NAME								"Bizarre Engine 2"
-		#macro BE_VERSION							"v1.1"
-		#macro BE_SUPPORT_LINK						"https://github.com/Coffee-Mug-Games/Bizarre-Engine-2/"
+		#macro BE_VERSION							"v1.2"
+		#macro BE_SUPPORT_LINK						"https://github.com/Lightning-Coffee-Games/Bizarre-Engine-2/"
 		
 	#endregion
 	
@@ -22,6 +22,7 @@ function be_init(){
 		#macro BE_TRANSITION						obj_be_transition
 		#macro BE_EXCEPTION							obj_be_exception
 		#macro BE_AUDIO								obj_be_audio
+		#macro BE_SUBTITLE							obj_be_subtitle
 	
 	#endregion
 	
@@ -100,6 +101,19 @@ function be_init(){
 	
 	#endregion
 	
+	#region subtitles
+		
+		enum SUBTITLE_EFFECT {
+			NONE,
+			DISAPPEAR,
+			TO_X,
+			TO_Y,
+			DISAPPEAR_TO_X,
+			DISAPPEAR_TO_Y
+		}
+		
+	#endregion
+	
 	#region internal ref
 		
 		be_config();
@@ -108,6 +122,17 @@ function be_init(){
 		#macro BE_ENGINE_INTERNAL_SUPPORT_LINK		(BE_CUSTOM_ENGINE) ? BE_CUSTOM_ENGINE_SUPPORT_LINK : BE_SUPPORT_LINK
 		#macro BE_ENGINE_INTERNAL_ADDITIONAL		(BE_CUSTOM_ENGINE) ? $"{BE_CUSTOM_ENGINE_NAME} based on {BE_NAME} {BE_VERSION}" : $"{BE_NAME} {BE_VERSION}"
 	
+	#endregion
+	
+	#region add modules to the game
+		
+		instance_create_depth(0, 0, BE_DELTA_TIME_DATA_DEPTH,	BE_DELTA_TIME);
+		instance_create_depth(0, 0, BE_DISPLAY_DATA_DEPTH,		BE_DISPLAY_DATA);
+		instance_create_depth(0, 0, BE_TRANSITION_DEPTH,		BE_TRANSITION);
+		instance_create_depth(0, 0, BE_BASE_DEPTH,				BE_EXCEPTION);
+		instance_create_depth(0, 0, BE_BASE_DEPTH,				BE_AUDIO);
+		instance_create_depth(0, 0, BE_BASE_DEPTH,				BE_SUBTITLE);
+		
 	#endregion
 	
 }

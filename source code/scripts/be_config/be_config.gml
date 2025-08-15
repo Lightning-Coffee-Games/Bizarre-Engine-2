@@ -17,5 +17,5 @@ function be_config(){
 	#macro BE_CUSTOM_ENGINE_NAME				""							// <-- Set a name of your custom engine based on Bizarre Engine 2.
 	#macro BE_CUSTOM_ENGINE_VERSION				"v1.0"						// <-- Set a custom version number of your custom engine based on Bizarre Engine 2.
 	#macro BE_CUSTOM_ENGINE_SUPPORT_LINK		""							// <-- Set a custom support link of your custom engine based on Bizarre Engine 2.
-
+	
 }

@@ -10,9 +10,10 @@
 /// @param {Real}						_bg_saturation_value				HSV Saturation value.
 /// @param {Real}						_bg_value							HSV value.
 /// @param {Bool}						_bg_outline							Enable outline mode.
+/// @param {Bool}						_bg_randomize						Enable randomize function.
 /// @return {Undefined}
 
-function be_draw_rainbow_transient(_bg_x, _bg_y, _bg_w, _bg_h, _bg_hue_speed, _bg_hue_start_value = 0, _bg_hue_min_value = 0, _bg_hue_max_value = 256, _bg_saturation_value = 256, _bg_value = 256, _bg_outline = false){
+function be_draw_rainbow_transient(_bg_x, _bg_y, _bg_w, _bg_h, _bg_hue_speed, _bg_hue_start_value = 0, _bg_hue_min_value = 0, _bg_hue_max_value = 256, _bg_saturation_value = 256, _bg_value = 256, _bg_outline = false, _bg_randomize = true){
 	
 	static _bg_hue_current_value = _bg_hue_start_value;
 	static _current_status = RAINBOW_STATE.NONE;
@@ -23,7 +24,8 @@ function be_draw_rainbow_transient(_bg_x, _bg_y, _bg_w, _bg_h, _bg_hue_speed, _b
 	switch (_current_status)
 		{
 			case RAINBOW_STATE.NONE:
-				randomize();
+				if (_bg_randomize) randomize();
+				
 				_bg_hue_current_value = _bg_hue_start_value;
 				_current_status = choose(RAINBOW_STATE.INCREASE, RAINBOW_STATE.DECREASE);
 			break;

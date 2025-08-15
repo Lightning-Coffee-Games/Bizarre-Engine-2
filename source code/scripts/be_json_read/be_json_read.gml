@@ -1,5 +1,5 @@
 /// @description						Load a JSON file and return the content using buffers.
-/// @param {String}						_filename						JSON file to read from.
+/// @param {String}						_filename						JSON file path.
 /// @return {Struct}
 
 function be_json_read(_filename){

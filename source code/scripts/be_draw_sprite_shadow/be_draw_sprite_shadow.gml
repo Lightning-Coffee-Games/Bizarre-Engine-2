@@ -1,4 +1,4 @@
-/// @description						Make scanlines effect.
+/// @description						Draw a sprite with a basic shadow.
 /// @param {Asset.GMSprite}				_sprite									Sprite to draw.
 /// @param {Real}						_subimg									Sub image.
 /// @param {Real}						_x										X position.

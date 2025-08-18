@@ -1,4 +1,4 @@
-/// @description						Make scanlines effect.
+/// @description						Draw a text with a basic shadow.
 /// @param {Real}						_x										X position.
 /// @param {Real}						_y										Y position.
 /// @param {String}						_string									String to draw.

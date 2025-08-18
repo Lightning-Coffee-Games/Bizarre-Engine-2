@@ -1,4 +1,4 @@
-/// @description						Draw a parallax effect using diferent backgrounds.
+/// @description						Draw a parallax effect using sprites.
 /// @param {Array[Array[Any]]}			_list								Array to set the diferent backgrounds.
 /// @return {Undefined}
 

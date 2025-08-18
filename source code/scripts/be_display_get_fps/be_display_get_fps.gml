@@ -12,8 +12,12 @@ function be_display_get_fps(_type) {
 				_result = display_get_frequency();
 			break;
 			
-			case DISPLAY_GET.GAME_SPEED:
+			case DISPLAY_GET.GAMESPEED_FPS:
 				_result = game_get_speed(gamespeed_fps);
+			break;
+			
+			case DISPLAY_GET.GAMESPEED_MICROSECONDS:
+				_result = game_get_speed(gamespeed_microseconds);
 			break;
 		}
 	

@@ -1,4 +1,4 @@
-/// @description						Set a parallax effect using diferent backgrounds.
+/// @description						Set a parallax effect using layers.
 /// @param {Array[Array[Any]]}			_list								Array to set the diferent backgrounds (open the script to see the example bellow).
 /// @param {Constant.Color}				_blend_color						Set the blend color of the layer.
 /// @return {Undefined}

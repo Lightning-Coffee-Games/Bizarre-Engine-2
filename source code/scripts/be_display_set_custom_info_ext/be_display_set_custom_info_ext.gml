@@ -4,13 +4,6 @@
 
 function be_display_set_custom_info_ext(_list) {
 	
-	/*
-		var _example = [	["Label 1", value],
-							["Label 2", value],
-							["Label 3", value]
-						];
-	*/
-	
 	var _list_result, _list_cache;
 	_list_result = "";
 	_list_cache = "";
@@ -23,3 +16,11 @@ function be_display_set_custom_info_ext(_list) {
 	
 	be_display_set_custom_info(_list_result);
 }
+
+
+/*
+	var _example = [	["Label 1", value],
+						["Label 2", value],
+						["Label 3", value]
+					];
+*/

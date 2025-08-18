@@ -1,4 +1,4 @@
-/// @description								Bizarre Engine 2 configuration, you can edit this data but you should't externally call this function.
+/// @description								Bizarre Engine 2 configuration. You can edit this data but you should't externally call this function.
 /// @return {Undefined}
 
 function be_config(){
@@ -17,5 +17,5 @@ function be_config(){
 	#macro BE_CUSTOM_ENGINE_NAME				""							// <-- Set a name of your custom engine based on Bizarre Engine 2.
 	#macro BE_CUSTOM_ENGINE_VERSION				"v1.0"						// <-- Set a custom version number of your custom engine based on Bizarre Engine 2.
 	#macro BE_CUSTOM_ENGINE_SUPPORT_LINK		""							// <-- Set a custom support link of your custom engine based on Bizarre Engine 2.
-
+	
 }

@@ -4,7 +4,7 @@
         <br>
         <br>
         <br>
-        <p>Welcome to Bizarre Engine 2 main repository (^^), an open source engine to Gamemaker (v2024.2.0.132 and above)</p>
+        <p>Welcome to Bizarre Engine 2 main repository (^^), an open source engine to Gamemaker (v2024.13.1.193 and above)</p>
         <br>
     </div>
     <div id="howto">
@@ -15,18 +15,19 @@
             <details>
                 <summary>Importing as package</summary>
                 <ol>
-                    <li>Open the <a href="https://github.com/Coffee-Mug-Games/Bizarre-Engine-2/releases">releases</a> to download the last version.</li>
+                    <li>Open the <a href="https://github.com/Coffee-Mug-Games/Bizarre-Engine-2/releases">releases</a> to download the lastest version.</li>
                     <li>Locate <code>BizarreEngine2.yymps</code> and download the file.</li>
                     <li>Launch Gamemaker and open the project.</li>
                     <li>Go to <code>Tools</code> section, then <code>Import local package</code>.</li>
                     <li>Find the downloaded file and import it, select <code>Bizarre Engine 2</code> folder, add all contents and import it.</li>
+                     <li>Open the <code>Setup guide.txt</code> and follow the instructions.</li>
                     <li>Have fun (It's obligatory, there's no turning back).</li>
                 </ol>
             </details>
             <details>
                 <summary>Importing as project</summary>
                 <ol>
-                    <li>Open the <a href="https://github.com/Coffee-Mug-Games/Bizarre-Engine-2/releases">releases</a> to download the last version.</li>
+                    <li>Open the <a href="https://github.com/Coffee-Mug-Games/Bizarre-Engine-2/releases">releases</a> to download the lastest version.</li>
                     <li>Locate <code>Source Code.zip</code> and download the file.</li>
                     <li>Open the file and extract the content folder <code>source code</code> to new Gamemaker project folder.</li>
                     <li>Launch Gamemaker and open the new project.</li>
@@ -34,7 +35,7 @@
                 </ol>
             </details>
             <br>
-            <p>Still having issues because you don't know witch one use? Please, visit <a href="https://coffee-mug-games.github.io/#blog">this section</a>.</p>
+            <p>Still having issues because you don't know which one use? Please, visit <a href="https://lightning-coffee-games.github.io/#blog">this section</a>.</p>
             <!--<p>Still having issues because you don't know witch one use? Please, visit <a href="#pleasesomebodyhelpmeimnew">this section</a>.</p>-->
         </div>
     </div>

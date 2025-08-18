@@ -1,4 +1,4 @@
-/// @description						Draw rainbow background using HSV, also, takes the same parameters as be_draw_rainbow() function.
+/// @description						Draw rainbow radius using HSV.
 /// @param {Real}						_bg_x								X display position.
 /// @param {Real}						_bg_y								Y display position.
 /// @param {Real}						_bg_w								Width end position.

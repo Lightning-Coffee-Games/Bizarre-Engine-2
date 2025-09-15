@@ -1,4 +1,4 @@
-/// @description						Delete a text range using tags, for example "Hello <World, how are you?>", setting tags < > whis will return only "Hello".
+/// @description						Delete a text range using tags, for example "Hello <World, how are you>?", by setting tags "<" and ">" whis will return only "Hello?".
 /// @param {String}						_text								Incoming text.
 /// @param {String}						_tag_start							Opening tag for start range.
 /// @param {String}						_tag_end							Closing tag for end range.

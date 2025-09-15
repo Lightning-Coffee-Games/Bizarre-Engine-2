@@ -28,12 +28,13 @@ for (var _i = 0; _i < text_max + 1; _i++)
 		if (text_record[_i].time > 0)
 			{
 				// text effect
-				if (text_record[_i].time <= text_record[_i].alpha * 10)
+				if (text_record[_i].time <= text_record[_i].alpha_max * 10)
 					{
+						// fade out effect
 						switch (text_record[_i].effect)
 							{
 								case SUBTITLE_EFFECT.DISAPPEAR:
-									text_record[_i].alpha -= 0.1 * BE_DELTA;
+									text_record[_i].alpha -= text_record[_i].alpha_speed * BE_DELTA;
 								break;
 								
 								case SUBTITLE_EFFECT.TO_X:
@@ -46,13 +47,21 @@ for (var _i = 0; _i < text_max + 1; _i++)
 								
 								case SUBTITLE_EFFECT.DISAPPEAR_TO_X:
 									text_record[_i].displace_x += text_record[_i].displacement_speed * BE_DELTA;
-									text_record[_i].alpha -= 0.1 * BE_DELTA;
+									text_record[_i].alpha -= text_record[_i].alpha_speed * BE_DELTA;
 								break;
 								
 								case SUBTITLE_EFFECT.DISAPPEAR_TO_Y:
 									text_record[_i].displace_y += text_record[_i].displacement_speed * BE_DELTA;
-									text_record[_i].alpha -= 0.1 * BE_DELTA;
+									text_record[_i].alpha -= text_record[_i].alpha_speed * BE_DELTA;
 								break;
+							}
+					}
+				else
+					{
+						// fade in effect
+						 if (text_record[_i].alpha < text_record[_i].alpha_max)
+							{
+								text_record[_i].alpha += text_record[_i].alpha_speed * BE_DELTA;
 							}
 					}
 				
@@ -65,7 +74,7 @@ for (var _i = 0; _i < text_max + 1; _i++)
 			{
 				if (_i >= text_max)
 					{
-						text_record[text_max].time = text_record[text_max].alpha * 10;
+						text_record[text_max].time = text_record[text_max].alpha_max * 10;
 						array_resize(text_record, text_max + 1);
 					}
 				else

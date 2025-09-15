@@ -18,10 +18,10 @@ text_record = [];
 text_total_record = [];
 text_effect = SUBTITLE_EFFECT.DISAPPEAR_TO_Y;
 text_displacement_speed = -2;
+text_alpha_speed = 0.1;
 text_closed_captions = true;
 text_x = display_get_gui_width() / 2;
 text_y = display_get_gui_height();
-
 
 // functions here
 
@@ -32,12 +32,14 @@ text_y = display_get_gui_height();
 /// @param {String}				_separator			If character name exists, this string will be the separator (by default ":").
 /// @param {Constant.Color}		_color				Text color on subtitle (NOTE: this property will not override the general subtitle color, use set_subtitle_color function to this).
 /// @param {Real}				_alpha				Set the subtitle alpha.
+/// @param {Real}				_alpha_onstart		Set the subtitle alpha on start value.
+/// @param {Real}				_alpha_speed		Set the subtitle alpha appearing animation speed.
 /// @param {Real}				_effect				Set the subtitle dissappear effect using SUBTITLE_EFFECT enum.
 /// @param {Real}				_disp_x				Set the subtitle X displacement (by default 0).
 /// @param {Real}				_disp_y				Set the subtitle Y displacement (by default same as X displacement).
 /// @param {Real}				_displacement_speed	Set the subtitle displacement speed.
 /// @return {Undefined}
-function add_line(_text, _character = "", _time = self.text_interval, _separator = ":", _color = self.text_color, _alpha = text_alpha, _effect = self.text_effect, _disp_x = 0, _disp_y = _disp_x, _displacement_speed = self.text_displacement_speed) {
+function add_line(_text, _character = "", _time = self.text_interval, _separator = ":", _color = self.text_color, _alpha = text_alpha, _alpha_onstart = 0, _alpha_speed = self.text_alpha_speed, _effect = self.text_effect, _disp_x = 0, _disp_y = _disp_x, _displacement_speed = self.text_displacement_speed) {
 	
 	if (self.text_closed_captions)
 		{
@@ -53,7 +55,9 @@ function add_line(_text, _character = "", _time = self.text_interval, _separator
 		text: (_character == "") ? $"{_text}" : $"{_character}{_separator} {_text}",
 		text_color: _color,
 		time: _time,
-		alpha: _alpha,
+		alpha_max: _alpha,
+		alpha: _alpha_onstart,
+		alpha_speed: _alpha_speed,
 		effect: _effect,
 		displace_x: _disp_x,
 		displace_y: _disp_y,
@@ -166,7 +170,7 @@ function get_subtitle_record_size() {
 }
 
 /// @description									Set the subtitle effect at end using SUBTITLE_EFFECT enum.
-/// @param {Real}				_value				Subtitle effect (by default SUBTITLE_EFFECT.DISAPPEAR).
+/// @param {Real}				_value				Subtitle effect (by default SUBTITLE_EFFECT.DISAPPEAR_TO_Y).
 /// @return {Undefined}
 function set_subtitle_effect(_value) {
 	self.text_effect = _value;
@@ -191,6 +195,19 @@ function get_subtitle_displacement_speed() {
 	return self.text_displacement_speed;
 }
 
+/// @description									Set the subtitle alpha speed.
+/// @param {Real}				_value				Speed (by default 0.5).
+/// @return {Undefined}
+function set_subtitle_alpha_speed(_value) {
+	self.text_alpha_speed = _value;
+}
+
+/// @description									Get the subtitle alpha speed.
+/// @return {Real}
+function get_subtitle_alpha_speed() {
+	return self.text_alpha_speed;
+}
+
 /// @description									Enable subtitles to infinite screen showing, a TRUE value enables the infinite showing, otherwise, a FALSE value uses the text interval time, then text disappears.
 /// @param {Bool}				_value				Value to set.
 /// @return {Undefined}
@@ -208,7 +225,7 @@ function get_subtitle_pause() {
 /// @param {Asset.GMFont}		_font				New font to set.
 /// @return {Undefined}
 function set_subtitle_font(_font) {
-	self.text_pause = _font;
+	self.text_font = _font;
 }
 
 /// @description									Get the subtitles font.

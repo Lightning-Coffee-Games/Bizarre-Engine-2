@@ -92,7 +92,6 @@ function be_init(){
 	#region audio
 		
 		enum AUDIO_TRANSITION_TYPE {
-			NONE,
 			EMITTER_GAIN,
 			SOUND_GAIN,
 			EMITTER_GAIN_TRANSITION,

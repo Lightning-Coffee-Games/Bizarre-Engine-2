@@ -4,7 +4,7 @@
         <br>
         <br>
         <br>
-        <p>Welcome to Bizarre Engine 2 main repository (^^), an open source engine to Gamemaker (v2024.13.1.193 and above)</p>
+        <p>Welcome to Bizarre Engine 2 main repository (^^), an open source framework for Gamemaker (v2024.13.1.193 and above)</p>
         <br>
     </div>
     <div id="howto">
@@ -13,7 +13,7 @@
         <div align="left">
             <p>Don't know how to start? No problem, here's a few options to import Bizarre Engine 2</p>
             <details>
-                <summary>Importing as package</summary>
+                <summary>Importing as package (recommended for existing projects)</summary>
                 <ol>
                     <li>Open the <a href="https://github.com/Coffee-Mug-Games/Bizarre-Engine-2/releases">releases</a> to download the lastest version.</li>
                     <li>Locate <code>BizarreEngine2.yymps</code> and download the file.</li>
@@ -25,7 +25,7 @@
                 </ol>
             </details>
             <details>
-                <summary>Importing as project</summary>
+                <summary>Importing as project (recommended as a start opint)</summary>
                 <ol>
                     <li>Open the <a href="https://github.com/Coffee-Mug-Games/Bizarre-Engine-2/releases">releases</a> to download the lastest version.</li>
                     <li>Locate <code>Source Code.zip</code> and download the file.</li>

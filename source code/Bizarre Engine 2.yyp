@@ -54,7 +54,7 @@
     {"id":{"name":"obj_be_display_data","path":"objects/obj_be_display_data/obj_be_display_data.yy",},},
     {"id":{"name":"obj_be_exception","path":"objects/obj_be_exception/obj_be_exception.yy",},},
     {"id":{"name":"obj_be_subtitle","path":"objects/obj_be_subtitle/obj_be_subtitle.yy",},},
-    {"id":{"name":"obj_be_time_step","path":"objects/obj_be_time_step/obj_be_time_step.yy",},},
+    {"id":{"name":"obj_be_timestep","path":"objects/obj_be_timestep/obj_be_timestep.yy",},},
     {"id":{"name":"obj_be_transition","path":"objects/obj_be_transition/obj_be_transition.yy",},},
     {"id":{"name":"init_room","path":"rooms/init_room/init_room.yy",},},
     {"id":{"name":"be_audio_emitter_gain_bezier","path":"scripts/be_audio_emitter_gain_bezier/be_audio_emitter_gain_bezier.yy",},},

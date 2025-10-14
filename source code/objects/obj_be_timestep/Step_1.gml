@@ -3,11 +3,11 @@
 // timestep
 timestep_counter += delta_time / 1000000;
 
-if (timestep_counter > timestep_tickrate)
+if (timestep_counter + timestep_epsilon > timestep_tickrate)
 	{
 		if (timestep_pause) return;
 		
-		var _num_steps = floor(timestep_counter / timestep_tickrate);
+		var _num_steps = floor((timestep_counter + timestep_epsilon) / timestep_tickrate);
 		
 		for (var _i = 0; _i < _num_steps; _i++)
 			{
@@ -19,5 +19,7 @@ if (timestep_counter > timestep_tickrate)
 					}
 			}
 		
-		timestep_counter = timestep_counter % (timestep_tickrate);
+		timestep_counter = (timestep_counter + timestep_epsilon) % (timestep_tickrate);
 	}
+
+timestep_interpolation = clamp(timestep_counter / timestep_tickrate, 0, 1);

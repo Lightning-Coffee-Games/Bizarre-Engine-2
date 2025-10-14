@@ -3,7 +3,7 @@
 /// @param {Real}						_time_step							Base time step (by default 1/BE_PROJECT_BASE_FPS macro).
 /// @return {Undefined}
 
-function be_time_step_update(_script, _time_step = 1/BE_PROJECT_BASE_FPS) {
+function be_timestep_update(_script, _time_step = 1/BE_PROJECT_BASE_FPS) {
 	
 	global.timestep_counter += delta_time / 1000000;
 	

@@ -1,12 +1,12 @@
 {
   "$GMObject":"",
-  "%Name":"obj_be_time_step",
+  "%Name":"obj_be_timestep",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":1,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"obj_be_time_step",
+  "name":"obj_be_timestep",
   "overriddenProperties":[],
   "parent":{
     "name":"objects",

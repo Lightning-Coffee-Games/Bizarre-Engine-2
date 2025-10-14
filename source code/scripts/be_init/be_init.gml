@@ -18,12 +18,13 @@ function be_init(){
 		#macro BE_LOGO_SQUARE						spr_be_logo_square
 		#macro BE_NO_TEXTURE						spr_be_no_texture
 		#macro BE_DELTA_TIME						obj_be_delta_time
-		#macro BE_TIME_STEP							obj_be_time_step
+		#macro BE_TIMESTEP							obj_be_timestep
 		#macro BE_DISPLAY_DATA						obj_be_display_data
 		#macro BE_TRANSITION						obj_be_transition
 		#macro BE_EXCEPTION							obj_be_exception
 		#macro BE_AUDIO								obj_be_audio
 		#macro BE_SUBTITLE							obj_be_subtitle
+		#macro BE_EPSILON							1000000000
 	
 	#endregion
 	
@@ -127,7 +128,7 @@ function be_init(){
 	#region add modules to the game
 		
 		instance_create_depth(0, 0, BE_DELTA_TIME_DATA_DEPTH,	BE_DELTA_TIME);
-		instance_create_depth(0, 0, BE_DELTA_TIME_DATA_DEPTH,	BE_TIME_STEP);
+		instance_create_depth(0, 0, BE_DELTA_TIME_DATA_DEPTH,	BE_TIMESTEP);
 		instance_create_depth(0, 0, BE_DISPLAY_DATA_DEPTH,		BE_DISPLAY_DATA);
 		instance_create_depth(0, 0, BE_TRANSITION_DEPTH,		BE_TRANSITION);
 		instance_create_depth(0, 0, BE_BASE_DEPTH,				BE_EXCEPTION);

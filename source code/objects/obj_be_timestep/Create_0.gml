@@ -8,6 +8,7 @@ timestep_counter = 0;
 timestep_tickrate = 1 / BE_PROJECT_BASE_FPS;
 timestep_epsilon = 1 / BE_EPSILON;
 timestep_interpolation = 0;
+timestep_delta_factor = 1000000;
 
 // functions here
 
@@ -18,21 +19,15 @@ timestep_interpolation = 0;
 /// @return {Undefined}
 function queue_add(_id, _method, _check_duplicated = true) {
 	
-	if (_check_duplicated)
-		{
-			for (var _i = 0; _i < array_length(self.timestep_list); _i++)
-				{
-					if (self.timestep_list[_i].id == _id) return;
-				}
-		}
+	if (_check_duplicated && self.queue_exists(_id)) return;
 	
-	var _data = {
+	var _obj = {
 		id: _id,
 		func: _method,
 		pause: false
 	};
 	
-	array_push(self.timestep_list, _data);
+	array_push(self.timestep_list, _obj);
 }
 
 /// @description										Returns the full timestep queue, including ID, function and pause state.
@@ -52,16 +47,38 @@ function queue_clear() {
 /// @return {Undefined}
 function queue_delete(_id) {
 	
+	var _pos = self.queue_find(_id);
+	
+	if (_pos != undefined)
+		{
+			array_delete(self.timestep_list, _pos, 1);
+			return;
+		}
+	
+	be_throw_error($"Can't delete ID from queue, ID [{_id}] does not exists");
+}
+
+/// @description										Returns the current ID position of the queue execution order, if ID doesn't exist returns Undefined.
+/// @param {String, Id.Instance}	_id					Object ID.
+/// @return {Real, Undefined}
+function queue_find(_id) {
+	
 	for (var _i = 0; _i < array_length(self.timestep_list); _i++)
 		{
 			if (self.timestep_list[_i].id == _id)
 				{
-					array_delete(self.timestep_list, _i, 1);
-					return;
+					return _i;
 				}
 		}
 	
-	be_throw_error($"Can't delete ID from queue, ID [{_id}] does not exists");
+	return undefined;
+}
+
+/// @description										Returns the current ID exists on the queue execution order.
+/// @param {String, Id.Instance}	_id					Object ID.
+/// @return {Bool}
+function queue_exists(_id) {
+	return (self.queue_find(_id) != undefined);
 }
 
 /// @description										Sets the global timestep pause state.
@@ -83,13 +100,12 @@ function get_pause() {
 /// @return {Undefined}
 function set_pause_id(_id, _pause) {
 	
-	for (var _i = 0; _i < array_length(self.timestep_list); _i++)
+	var _pos = self.queue_find(_id);
+	
+	if (_pos != undefined)
 		{
-			if (self.timestep_list[_i].id == _id)
-				{
-					self.timestep_list[_i].pause = _pause;
-					return;
-				}
+			self.timestep_list[_pos].pause = _pause;
+			return;
 		}
 	
 	be_throw_error($"Can't set pause value, ID [{_id}] does not exists");
@@ -100,9 +116,11 @@ function set_pause_id(_id, _pause) {
 /// @return {Bool}
 function get_pause_id(_id) {
 	
-	for (var _i = 0; _i < array_length(self.timestep_list); _i++)
+	var _pos = self.queue_find(_id);
+	
+	if (_pos != undefined)
 		{
-			if (self.timestep_list[_i].id == _id) return self.timestep_list[_i].pause;
+			return self.timestep_list[_pos].pause;
 		}
 	
 	be_throw_error($"Can't get pause value, ID [{_id}] does not exists");
@@ -138,6 +156,19 @@ function set_epsilon(_value) {
 /// @return {Real}
 function get_epsilon() {
 	return (1 / self.timestep_epsilon);
+}
+
+/// @description										Sets the delta factor value expressed in microseconds.
+/// @param {Real}					_value				New delta factor value (by default 1000000).
+/// @return {Undefined}
+function set_delta_factor(_value) {
+	self.timestep_delta_factor = _value;
+}
+
+/// @description										Returns the current timestep delta factor value.
+/// @return {Real}
+function get_delta_factor() {
+	return self.timestep_delta_factor;
 }
 
 /// @description										Returns the current timestep interpolation (0 - 1).

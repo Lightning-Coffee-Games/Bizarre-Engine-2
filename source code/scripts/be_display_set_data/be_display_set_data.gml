@@ -3,5 +3,5 @@
 /// @return {Undefined}
 
 function be_display_set_data(_value) {
-	BE_DISPLAY_DATA.display_value = _value;
+	BE_GENERAL.display_value = _value;
 }

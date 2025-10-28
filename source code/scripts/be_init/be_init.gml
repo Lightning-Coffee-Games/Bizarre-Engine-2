@@ -19,9 +19,8 @@ function be_init(){
 		#macro BE_NO_TEXTURE						spr_be_no_texture
 		#macro BE_DELTA_TIME						obj_be_delta_time
 		#macro BE_TIMESTEP							obj_be_timestep
-		#macro BE_DISPLAY_DATA						obj_be_display_data
 		#macro BE_TRANSITION						obj_be_transition
-		#macro BE_EXCEPTION							obj_be_exception
+		#macro BE_GENERAL							obj_be_general_controller
 		#macro BE_AUDIO								obj_be_audio
 		#macro BE_SUBTITLE							obj_be_subtitle
 		#macro BE_EPSILON							1000000000
@@ -129,9 +128,8 @@ function be_init(){
 		
 		instance_create_depth(0, 0, BE_DELTA_TIME_DATA_DEPTH,	BE_DELTA_TIME);
 		instance_create_depth(0, 0, BE_DELTA_TIME_DATA_DEPTH,	BE_TIMESTEP);
-		instance_create_depth(0, 0, BE_DISPLAY_DATA_DEPTH,		BE_DISPLAY_DATA);
 		instance_create_depth(0, 0, BE_TRANSITION_DEPTH,		BE_TRANSITION);
-		instance_create_depth(0, 0, BE_BASE_DEPTH,				BE_EXCEPTION);
+		instance_create_depth(0, 0, BE_BASE_DEPTH,				BE_GENERAL);
 		instance_create_depth(0, 0, BE_BASE_DEPTH,				BE_AUDIO);
 		instance_create_depth(0, 0, BE_BASE_DEPTH,				BE_SUBTITLE);
 		

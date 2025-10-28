@@ -2,5 +2,5 @@
 /// @return {Real}
 
 function be_display_get_data() {
-	return BE_DISPLAY_DATA.display_value;
+	return BE_GENERAL.display_value;
 }

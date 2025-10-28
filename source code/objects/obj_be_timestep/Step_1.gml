@@ -1,7 +1,6 @@
-/// @description update value
+/// @description update timestep
 
-// timestep
-timestep_counter += delta_time / 1000000;
+timestep_counter += delta_time / timestep_delta_factor;
 
 if (timestep_counter + timestep_epsilon > timestep_tickrate)
 	{

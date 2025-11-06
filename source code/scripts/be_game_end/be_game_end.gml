@@ -1,7 +1,7 @@
 /// @description						Finish the game deactivating objects.
 /// @param {Array}						_instances							Instance list to deactivate.
 /// @param {Bool}						_instances_destroy					Destroy instances after deactivate.
-/// @param {Asset.GMScript}				_script_execute						Execute a script before game ends.
+/// @param {Function, Asset.GMScript}	_script_execute						Execute a function or script before game ends.
 /// @param {Real}						_return_code						Return code of game_end execution.
 /// @return {Undefined}
 
@@ -16,9 +16,8 @@ function be_game_end(_instances = undefined, _instances_destroy = false, _script
 				}
 		}
 	
-	if !is_undefined(_script_execute) script_execute(_script_execute);
+	if !is_undefined(_script_execute) _script_execute();
 	
 	audio_stop_all();
 	game_end(_return_code);
-	
 }

@@ -1,4 +1,4 @@
-/// @description						This function will return the current date time as string.
+/// @description						This function returns the current date time as string.
 /// @param {Bool}						_invert_day							Inverts the day output (10/03/2024 > 03/10/2024).
 /// @param {Bool}						_24_hour_mode						Change the hour output (05:30:05 PM > 17:03:05).
 /// @param {String}						_day_separator						Change the day separator between numbers.

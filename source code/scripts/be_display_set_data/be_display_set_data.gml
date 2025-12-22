@@ -1,5 +1,5 @@
-/// @description						Set display data value using DISPLAY_DATA_MODE.
-/// @param {Real}						_value								Value to set.
+/// @description						Set display data value.
+/// @param {Real}						_value								Value to set (using DISPLAY_DATA_MODE).
 /// @return {Undefined}
 
 function be_display_set_data(_value) {

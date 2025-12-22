@@ -42,7 +42,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.14.0.207",
+    "IDEVersion":"2024.14.2.213",
   },
   "name":"Bizarre Engine 2",
   "resources":[
@@ -98,8 +98,9 @@
     {"id":{"name":"be_log_here","path":"scripts/be_log_here/be_log_here.yy",},},
     {"id":{"name":"be_reporter","path":"scripts/be_reporter/be_reporter.yy",},},
     {"id":{"name":"be_string_delete_range","path":"scripts/be_string_delete_range/be_string_delete_range.yy",},},
+    {"id":{"name":"be_struct_merge","path":"scripts/be_struct_merge/be_struct_merge.yy",},},
     {"id":{"name":"be_throw_error","path":"scripts/be_throw_error/be_throw_error.yy",},},
-    {"id":{"name":"be_time_step_update","path":"scripts/be_time_step_update/be_time_step_update.yy",},},
+    {"id":{"name":"be_timestep_update","path":"scripts/be_timestep_update/be_timestep_update.yy",},},
     {"id":{"name":"be_transition_get_color","path":"scripts/be_transition_get_color/be_transition_get_color.yy",},},
     {"id":{"name":"be_transition_get_depth","path":"scripts/be_transition_get_depth/be_transition_get_depth.yy",},},
     {"id":{"name":"be_transition_get_loop","path":"scripts/be_transition_get_loop/be_transition_get_loop.yy",},},

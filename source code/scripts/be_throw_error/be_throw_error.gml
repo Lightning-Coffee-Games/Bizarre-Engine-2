@@ -1,4 +1,4 @@
-/// @description						Display a Bizarre Engine 2 error message.
+/// @description						Display a Bizarre Engine 2 error message, returns undefined as value.
 /// @param {String}						_inner_text							Text to show.
 /// @param {String}						_reference							Object reference.
 /// @param {Bool}						_debug_log							Change to show only inside the output window.
@@ -11,4 +11,6 @@ function be_throw_error(_inner_text = "No description provied", _reference = obj
 	_error_log = "\n-----------------------------------------\n";
 	
 	if !(_debug_log) show_message_async(_error) else show_debug_message($"{_error_log}{_error}{_error_log}");
+	
+	return undefined;
 }

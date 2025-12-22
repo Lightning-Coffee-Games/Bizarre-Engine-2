@@ -1,5 +1,5 @@
-/// @description						Get Bizarre Engine 2 FPS.
-/// @param {Real}						_type								Choose FPS return type using DISPLAY_GET enum.
+/// @description						Get Bizarre Engine 2 display frame values.
+/// @param {Real}						_type								FPS value return type (using DISPLAY_GET enum).
 /// @return {Real}
 
 function be_display_get_fps(_type) {

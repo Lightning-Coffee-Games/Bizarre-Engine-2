@@ -1,5 +1,5 @@
 /// @description						Change screen mode.
-/// @param {Real}						_display_mode						Screen mode to change, using SCREEN_MODE enum.
+/// @param {Real}						_display_mode						Screen mode (using DISPLAY_MODE enum).
 /// @return {Undefined}
 
 function be_display_change_mode(_display_mode) {

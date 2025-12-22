@@ -1,9 +1,9 @@
 {
   "$GMScript":"v1",
-  "%Name":"be_time_step_update",
+  "%Name":"be_struct_merge",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"be_time_step_update",
+  "name":"be_struct_merge",
   "parent":{
     "name":"other",
     "path":"folders/Bizarre Engine 2/scripts/other.yy",

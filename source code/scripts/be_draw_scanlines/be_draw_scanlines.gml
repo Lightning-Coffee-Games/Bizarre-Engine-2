@@ -1,4 +1,4 @@
-/// @description						Make scanlines effect.
+/// @description						Draws a simple scanline effect using sprites.
 /// @param {Real}						_ammount								Ammount of lines.
 /// @param {Real}						_x										X position.
 /// @param {Real}						_y										Y position.

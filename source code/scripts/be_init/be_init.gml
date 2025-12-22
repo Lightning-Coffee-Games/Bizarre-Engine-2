@@ -116,6 +116,8 @@ function be_init(){
 	
 	#region internal ref
 		
+		if instance_exists(BE_GENERAL) return;
+		
 		be_config();
 		#macro BE_ENGINE_INTERNAL_NAME				(BE_CUSTOM_ENGINE) ? BE_CUSTOM_ENGINE_NAME : BE_NAME
 		#macro BE_ENGINE_INTERNAL_VERSION			(BE_CUSTOM_ENGINE) ? BE_CUSTOM_ENGINE_VERSION : BE_VERSION
@@ -126,10 +128,10 @@ function be_init(){
 	
 	#region add modules to the game
 		
+		instance_create_depth(0, 0, BE_BASE_DEPTH,				BE_GENERAL);
 		instance_create_depth(0, 0, BE_DELTA_TIME_DATA_DEPTH,	BE_DELTA_TIME);
 		instance_create_depth(0, 0, BE_DELTA_TIME_DATA_DEPTH,	BE_TIMESTEP);
 		instance_create_depth(0, 0, BE_TRANSITION_DEPTH,		BE_TRANSITION);
-		instance_create_depth(0, 0, BE_BASE_DEPTH,				BE_GENERAL);
 		instance_create_depth(0, 0, BE_BASE_DEPTH,				BE_AUDIO);
 		instance_create_depth(0, 0, BE_BASE_DEPTH,				BE_SUBTITLE);
 		

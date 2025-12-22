@@ -1,5 +1,5 @@
-/// @description						Check if display data value is the given using DISPLAY_DATA_MODE.
-/// @param {Real}						_value								Value to check.
+/// @description						Check if display data value is the given.
+/// @param {Real}						_value								Value to check (using DISPLAY_DATA_MODE).
 /// @return {Bool}
 
 function be_display_is_data(_value) {

@@ -1,6 +1,6 @@
 /// @description						Save a custom log on a file.
 /// @param {String}						_file								File to write log data.
-/// @param {String}						_reference							Reference (by default it's the object name).
+/// @param {String}						_reference							Reference (by default object index name).
 /// @param {String}						_description						Description to show.
 /// @param {Bool}						_use_counter						Start an internal counter and write on every function call.
 /// @return {Undefined}

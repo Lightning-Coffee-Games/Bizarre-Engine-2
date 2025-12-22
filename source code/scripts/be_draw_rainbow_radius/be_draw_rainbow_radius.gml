@@ -1,9 +1,9 @@
-/// @description						Draw rainbow radius using HSV.
+/// @description						Draw rainbow radius using HSV color function.
 /// @param {Real}						_bg_x								X display position.
 /// @param {Real}						_bg_y								Y display position.
 /// @param {Real}						_bg_w								Width end position.
 /// @param {Real}						_bg_h								Height end position.
-/// @param {Real}						_bg_hue_speed						Transition animation between hue_min and hue_max (by default increment).
+/// @param {Real}						_bg_hue_speed						Transition animation between hue_min and hue_max (by default increments the set value).
 /// @param {Real}						_bg_hue_start_value					HSV HUE start value of animation.
 /// @param {Real}						_bg_hue_min_value					HSV HUE minimum value of animation.
 /// @param {Real}						_bg_hue_max_value					HSV HUE maximum value of animation.

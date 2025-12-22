@@ -1,4 +1,4 @@
-/// @description						Display a Bizarre Engine 2 log message.
+/// @description						Displays a Bizarre Engine 2 log message.
 /// @param {String}						_description						Description to show.
 /// @param {String}						_reference							Object reference.
 /// @param {Bool}						_output_log							Enable to show only inside the output window.

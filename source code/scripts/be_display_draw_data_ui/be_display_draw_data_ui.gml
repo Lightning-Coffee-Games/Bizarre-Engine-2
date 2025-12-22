@@ -1,11 +1,12 @@
 /// @description						Draws the display data stats values (use on Draw GUI event).
+///										WARNING: This function is meant for DEBUGGING purposes and should not be used on the final game.
 /// @param {Real}						_display_x							X display position.
 /// @param {Real}						_display_y							Y display position.
 /// @param {Real}						_text_alpha							Text alpha.
 /// @param {Real}						_text_depth							Text depth.
 /// @param {Constant.Color}				_text_color							Color of unselected text.
-/// @param {Real}						_text_shadow_sep_x					X separation of shadow between text (px).
-/// @param {Real}						_text_shadow_sep_y					Y separation of shadow between text (px).
+/// @param {Real}						_text_shadow_sep_x					X separation of shadow between text in pixels.
+/// @param {Real}						_text_shadow_sep_y					Y separation of shadow between text in pixels.
 /// @param {Constant.Color}				_text_shadow_color					Color of shadow text.
 /// @return {Undefined}
 

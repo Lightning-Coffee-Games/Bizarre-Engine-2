@@ -11,8 +11,8 @@ function be_game_end(_instances = undefined, _instances_destroy = false, _script
 		{
 			for (var _i = 0; _i < array_length(_instances); _i++)
 				{
-					instance_deactivate_object(_instances[_i]);
 					if (_instances_destroy) instance_destroy(_instances[_i]);
+					else instance_deactivate_object(_instances[_i]);
 				}
 		}
 	

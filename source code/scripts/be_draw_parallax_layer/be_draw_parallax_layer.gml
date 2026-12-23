@@ -52,13 +52,14 @@ function be_draw_parallax_layer(_list, _blend_color = c_white){
 					
 			var _layer = layer_get_id(_data.layerid);
 			
-			if !(layer_background_exists(_layer, _data.sprite))
+			_bg = layer_background_get_id(_layer);
+			
+			if (_bg == -1)
 				{
 					_bg = layer_background_create(_layer, _data.sprite);
 				}
 			else
 				{
-					_bg = layer_background_get_id(_layer);
 					layer_background_sprite(_bg, _data.sprite);
 				}
 			

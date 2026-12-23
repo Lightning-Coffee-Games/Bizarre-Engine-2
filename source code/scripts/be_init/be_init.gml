@@ -24,6 +24,7 @@ function be_init(){
 		#macro BE_AUDIO								obj_be_audio
 		#macro BE_SUBTITLE							obj_be_subtitle
 		#macro BE_EPSILON							1000000000
+		#macro BE_MAX_STEPS							5
 	
 	#endregion
 	
@@ -31,8 +32,8 @@ function be_init(){
 	
 		#macro BE_BASE_DEPTH						9999
 		#macro BE_DELTA_TIME_DATA_DEPTH				BE_BASE_DEPTH
-		#macro BE_DISPLAY_DATA_DEPTH				BE_BASE_DEPTH - 1
-		#macro BE_TRANSITION_DEPTH					BE_BASE_DEPTH
+		#macro BE_DISPLAY_DATA_DEPTH				-BE_BASE_DEPTH - 1
+		#macro BE_TRANSITION_DEPTH					-BE_BASE_DEPTH
 	
 	#endregion
 	

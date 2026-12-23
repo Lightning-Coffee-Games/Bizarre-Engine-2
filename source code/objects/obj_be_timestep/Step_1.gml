@@ -1,12 +1,12 @@
 /// @description update timestep
 
+if (timestep_pause) return;
+
 timestep_counter += delta_time / timestep_delta_factor;
 
 if (timestep_counter + timestep_epsilon > timestep_tickrate)
 	{
-		if (timestep_pause) return;
-		
-		var _num_steps = floor((timestep_counter + timestep_epsilon) / timestep_tickrate);
+		var _num_steps = min(floor((timestep_counter + timestep_epsilon) / timestep_tickrate), timestep_max_steps);
 		
 		for (var _i = 0; _i < _num_steps; _i++)
 			{

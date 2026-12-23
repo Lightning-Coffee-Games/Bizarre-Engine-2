@@ -6,6 +6,12 @@ _bg_offset = 16;
 _text_sep = -1;
 _offset_y = 0;
 
+// old state
+var _old_font, _old_halign, _old_color;
+_old_font = draw_get_font();
+_old_halign = draw_get_halign();
+_old_color = draw_get_color();
+
 // text configuration
 draw_set_font(text_font);
 draw_set_halign(fa_center);
@@ -85,3 +91,7 @@ for (var _i = 0; _i < text_max + 1; _i++)
 		
 		_offset_y += _text_height + text_line_sep;
 	}
+
+draw_set_font(_old_font);
+draw_set_halign(_old_halign);
+draw_set_color(_old_color);

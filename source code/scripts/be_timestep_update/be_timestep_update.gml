@@ -1,25 +1,27 @@
-/// @function							be_timestep_update(script, tickrate)
-/// @description						Execute a simple time step code every tick.
-///										NOTE: This operation needs to be called only once per frame on step event, otherwise will cause a timing collision problem.
-///										WARNING: This is a deprecated function and should not be used on the final game, use BE_TIMESTEP controller instead.
-/// @param {Function, Asset.GMScript}	_script								Function or code to execute every tick.
-/// @param {Real}						_tickrate							Base time step tickrate (by default 1/BE_PROJECT_BASE_FPS macro).
+/// @description						Executes a function at a fixed tickrate. Call it every Step. Each _key keeps its own time counter, so it can be called several times per frame using different keys.
+///										NOTE: It is not affected by the pause or the step limit of the BE_TIMESTEP controller.
+/// @param {Function, Asset.GMScript}	_script				Function or script to execute every tick.
+/// @param {Real}						_tickrate			Duration of each tick in seconds (by default 1/BE_PROJECT_BASE_FPS).
+/// @param {String}						_key				Counter identifier (by default the caller instance ID as string).
 /// @return {Undefined}
-/// @deprecated
 
-function be_timestep_update(_script, _tickrate = 1/BE_PROJECT_BASE_FPS) {
+function be_timestep_update(_script, _tickrate = 1/BE_PROJECT_BASE_FPS, _key = string(id)) {
 	
-	global.timestep_counter += delta_time / 1000000;
+	static _counters = {};
 	
-	if (global.timestep_counter > _tickrate)
+	if !(variable_struct_exists(_counters, _key)) _counters[$ _key] = 0;
+	
+	_counters[$ _key] += delta_time / 1000000;
+	
+	if (_counters[$ _key] > _tickrate)
 		{
-		    var _num_steps = floor(global.timestep_counter / _tickrate);
+		    var _num_steps = floor(_counters[$ _key] / _tickrate);
 			
 		    for (var _i = 0; _i < _num_steps; _i++)
 			    {
 					if (is_method(_script)) _script() else script_execute(_script);
 			    }
 			
-		    global.timestep_counter = global.timestep_counter % (_tickrate);
+		    _counters[$ _key] = _counters[$ _key] % (_tickrate);
 		}
 }

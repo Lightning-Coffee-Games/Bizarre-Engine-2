@@ -1,7 +1,5 @@
 /// @description defiene vals
 
-global.timestep_counter = 0;
-
 timestep_list = [];
 timestep_pause = false;
 timestep_counter = 0;
@@ -9,6 +7,7 @@ timestep_tickrate = 1 / BE_PROJECT_BASE_FPS;
 timestep_epsilon = 1 / BE_EPSILON;
 timestep_interpolation = 0;
 timestep_delta_factor = 1000000;
+timestep_max_steps = BE_MAX_STEPS;
 
 // functions here
 
@@ -169,6 +168,19 @@ function set_delta_factor(_value) {
 /// @return {Real}
 function get_delta_factor() {
 	return self.timestep_delta_factor;
+}
+
+/// @description										Sets the max amount of steps per frame.
+/// @param {Real}					_value				New limit (minimum 1).
+/// @return {Undefined}
+function set_max_steps(_value) {
+	self.timestep_max_steps = max(1, floor(_value));
+}
+
+/// @description										Returns the max amount of steps per frame.
+/// @return {Real}
+function get_max_steps() {
+	return self.timestep_max_steps;
 }
 
 /// @description										Returns the current timestep interpolation (0 - 1).

@@ -3,14 +3,13 @@
 /// @param {Real}						_display_x							X display position.
 /// @param {Real}						_display_y							Y display position.
 /// @param {Real}						_text_alpha							Text alpha.
-/// @param {Real}						_text_depth							Text depth.
 /// @param {Constant.Color}				_text_color							Color of unselected text.
 /// @param {Real}						_text_shadow_sep_x					X separation of shadow between text in pixels.
 /// @param {Real}						_text_shadow_sep_y					Y separation of shadow between text in pixels.
 /// @param {Constant.Color}				_text_shadow_color					Color of shadow text.
 /// @return {Undefined}
 
-function be_display_draw_data_ui(_display_x, _display_y,  _text_alpha = 1, _text_depth = BE_DISPLAY_DATA_DEPTH, _text_color = c_white, _text_shadow_sep_x = 2, _text_shadow_sep_y = _text_shadow_sep_x, _text_shadow_color = c_black) {
+function be_display_draw_data_ui(_display_x, _display_y,  _text_alpha = 1, _text_color = c_white, _text_shadow_sep_x = 2, _text_shadow_sep_y = _text_shadow_sep_x, _text_shadow_color = c_black) {
 	
 	if (BE_GENERAL.display_value == DISPLAY_DATA_MODE.NONE) return;
 	
@@ -52,6 +51,5 @@ function be_display_draw_data_ui(_display_x, _display_y,  _text_alpha = 1, _text
 			break;
 		}
 	
-	depth = _text_depth;
 	be_draw_text_shadow(_display_x, _display_y, string(_current_text), _text_shadow_sep_x, _text_shadow_sep_y, _text_color, _text_shadow_color, _text_alpha);
 }

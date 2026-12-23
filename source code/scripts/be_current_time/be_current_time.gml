@@ -16,9 +16,10 @@ function be_current_time(_invert_day = false, _24_hour_mode = false, _day_separa
 	
 	if !(_24_hour_mode)
 		{
-			var _is_pm = (current_hour > 12) ? "PM" : "AM";
+			var _is_pm = (current_hour >= 12) ? "PM" : "AM";
+			_new_hour = current_hour mod 12;
 			
-			if (current_hour > 12) _new_hour = current_hour - 12;
+			if (_new_hour == 0) _new_hour = 12;
 			
 			_current_hour = $"{_new_hour}{_time_separator}{current_minute}{_time_separator}{current_second} [{_is_pm}]";
 		}

@@ -5,7 +5,7 @@
 /// @param {Bool}						_use_counter						Start an internal counter and write on every function call.
 /// @return {Undefined}
 
-function be_reporter(_file, _reference = object_get_name(object_index), _description = "No description provied", _use_counter = false) {
+function be_reporter(_file, _reference = object_get_name(object_index), _description = "No description provided", _use_counter = false) {
 	
 	static _msg_counter = 0;
 	

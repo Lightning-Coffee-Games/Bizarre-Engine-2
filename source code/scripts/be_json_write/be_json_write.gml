@@ -7,8 +7,8 @@
 function be_json_write(_filename, _struct, _prettify = true){
 	
 	var _content = json_stringify(_struct, _prettify);
-	var _buffer = buffer_create(string_length(_content), buffer_grow, 1);
-	buffer_write(_buffer, buffer_string, _content);
+	var _buffer = buffer_create(string_byte_length(_content), buffer_fixed, 1);
+	buffer_write(_buffer, buffer_text, _content);
 	buffer_save(_buffer, _filename);
 	buffer_delete(_buffer);
 }

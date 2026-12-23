@@ -13,7 +13,7 @@ text_size = 1;
 text_size_record = 0.8;
 text_background = false;
 text_background_image = spr_be_subtitle;
-text_font = asset_font;
+text_font = -1;
 text_record = [];
 text_total_record = [];
 text_effect = SUBTITLE_EFFECT.DISAPPEAR_TO_Y;
@@ -43,8 +43,8 @@ function add_line(_text, _character = "", _time = self.text_interval, _separator
 	
 	if (self.text_closed_captions)
 		{
-			_text = string_replace(_text, "<cc>" , "[");
-			_text = string_replace(_text, "</cc>" , "]");
+			_text = string_replace_all(_text, "<cc>" , "[");
+			_text = string_replace_all(_text, "</cc>" , "]");
 		}
 	else
 		{

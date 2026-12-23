@@ -178,6 +178,7 @@ With `BE_CUSTOM_ENGINE` enabled you can also set its name, version and support l
 <a id="license"></a>
 # 📄 License
 Bizarre Engine 2 is open source under the [MIT License](LICENSE).
+> If you build something based on Bizarre Engine 2, a "Based on Bizarre Engine 2" credit is appreciated ♥.
  
 <br>
  

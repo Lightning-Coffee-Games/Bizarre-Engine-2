@@ -1,10 +1,10 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"spr_be_scanline",
   "bboxMode":0,
-  "bbox_bottom":63,
+  "bbox_bottom":5,
   "bbox_left":0,
-  "bbox_right":63,
+  "bbox_right":9,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -12,7 +12,7 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"5db00dc5-f372-4ab0-9bd4-3592d5178196","name":"5db00dc5-f372-4ab0-9bd4-3592d5178196","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"5db00dc5-f372-4ab0-9bd4-3592d5178196","name":"5db00dc5-f372-4ab0-9bd4-3592d5178196","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
@@ -32,7 +32,7 @@
   "resourceType":"GMSprite",
   "resourceVersion":"2.0",
   "sequence":{
-    "$GMSequence":"",
+    "$GMSequence":"v1",
     "%Name":"spr_be_scanline",
     "autoRecord":true,
     "backdropHeight":768,

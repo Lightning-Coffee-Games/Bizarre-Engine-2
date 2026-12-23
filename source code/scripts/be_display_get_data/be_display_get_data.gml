@@ -1,6 +1,6 @@
-/// @description						Get Bizarre Engine 2 display data value.
+/// @description						Get display data value.
 /// @return {Real}
 
 function be_display_get_data() {
-	return BE_DISPLAY_DATA.display_value;
+	return BE_GENERAL.display_value;
 }

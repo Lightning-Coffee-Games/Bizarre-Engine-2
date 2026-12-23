@@ -1,0 +1,3 @@
+# ignore local package files
+_package
+*.yymps

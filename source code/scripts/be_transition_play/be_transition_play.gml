@@ -1,4 +1,4 @@
-/// @description						Play a Bizarre Engine 2 transition with the next parameters.
+/// @description						Play a transition.
 /// @param {Real}						_style								Set the transition style using TRANSITION_STYLE enum.
 /// @param {Real}						_state								Start with a transition state using TRANSITION_STATE enum.
 /// @param {Real}						_speed								Set the transition speed.

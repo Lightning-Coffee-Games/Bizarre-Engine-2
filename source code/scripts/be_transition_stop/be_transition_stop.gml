@@ -1,4 +1,4 @@
-/// @description						Stop the Bizarre Engine 2 transition anim.
+/// @description						Stop the current transition.
 /// @return {Undefined}
 
 function be_transition_stop() {

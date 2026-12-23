@@ -1,6 +1,6 @@
-/// @description						Get Bizarre Engine 2 FPS.
-/// @param {Real}						_type								Choose FPS return type using DISPLAY_GET enum.
-/// @return {Undefined}
+/// @description						Get Bizarre Engine 2 display frame values.
+/// @param {Real}						_type								FPS value return type (using DISPLAY_GET enum).
+/// @return {Real}
 
 function be_display_get_fps(_type) {
 	
@@ -12,8 +12,12 @@ function be_display_get_fps(_type) {
 				_result = display_get_frequency();
 			break;
 			
-			case DISPLAY_GET.GAME_SPEED:
+			case DISPLAY_GET.GAMESPEED_FPS:
 				_result = game_get_speed(gamespeed_fps);
+			break;
+			
+			case DISPLAY_GET.GAMESPEED_MICROSECONDS:
+				_result = game_get_speed(gamespeed_microseconds);
 			break;
 		}
 	

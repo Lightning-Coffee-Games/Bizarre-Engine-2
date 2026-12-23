@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"be_reporter",
   "parent":{
-    "name":"other",
-    "path":"folders/Bizarre Engine 2/scripts/other.yy",
+    "name":"debug",
+    "path":"folders/Bizarre Engine 2/scripts/debug.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

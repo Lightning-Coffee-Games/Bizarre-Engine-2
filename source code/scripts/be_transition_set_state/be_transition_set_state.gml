@@ -3,5 +3,5 @@
 /// @return {Undefined}
 
 function be_transition_set_state(_state) {
-	BE_TRANSITION.transition_style = _state;
+	BE_TRANSITION.transition_state = _state;
 }

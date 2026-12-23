@@ -20,6 +20,13 @@ function be_exception(){
 				_message = $"{_title}\n\n\nError info: {_exception.message}";
 			}
 		
-		show_message($"{_message}\n\n\n{_support}\n\n\n\n{BE_ENGINE_INTERNAL_ADDITIONAL}");
+		if (os_type == os_windows)
+			{
+				show_message($"{_message}\n\n\n{_support}\n\n\n\n{BE_ENGINE_INTERNAL_ADDITIONAL}");
+			}
+		else
+			{
+				show_message_async($"{_message}\n\n\n{_support}\n\n\n\n{BE_ENGINE_INTERNAL_ADDITIONAL}");
+			}
 	});
 }

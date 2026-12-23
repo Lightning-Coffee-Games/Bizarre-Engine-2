@@ -1,10 +1,10 @@
-/// @description						Display a Bizarre Engine 2 log message.
+/// @description						Displays a Bizarre Engine 2 log message.
 /// @param {String}						_description						Description to show.
 /// @param {String}						_reference							Object reference.
 /// @param {Bool}						_output_log							Enable to show only inside the output window.
 /// @return {Undefined}
 
-function be_log_here(_description = "No description provied", _reference = object_get_name(object_index), _output_log = true) {
+function be_log_here(_description = "No description provided", _reference = object_get_name(object_index), _output_log = true) {
 	
 	static _msg_counter = 0;
 	

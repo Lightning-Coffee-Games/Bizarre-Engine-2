@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"spr_be_logo",
   "bboxMode":0,
   "bbox_bottom":973,
@@ -12,7 +12,7 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"e08f0850-2d57-4c10-b3e6-cb56337d35ab","name":"e08f0850-2d57-4c10-b3e6-cb56337d35ab","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"e08f0850-2d57-4c10-b3e6-cb56337d35ab","name":"e08f0850-2d57-4c10-b3e6-cb56337d35ab","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
@@ -32,7 +32,7 @@
   "resourceType":"GMSprite",
   "resourceVersion":"2.0",
   "sequence":{
-    "$GMSequence":"",
+    "$GMSequence":"v1",
     "%Name":"spr_be_logo",
     "autoRecord":true,
     "backdropHeight":768,

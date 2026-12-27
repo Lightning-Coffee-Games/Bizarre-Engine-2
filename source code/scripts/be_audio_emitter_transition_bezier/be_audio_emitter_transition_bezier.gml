@@ -13,17 +13,26 @@
 /// @return {Undefined}
 
 function be_audio_emitter_transition_bezier(_emitter_in, _emitter_out, _animcurve_id_in, _animcurve_channel_in, _animcurve_id_out, _animcurve_channel_out, _animcurve_speed, _animcurve_posx_in_start = 0, _animcurve_posx_in_end = 1, _animcurve_posx_out_start = _animcurve_posx_in_start, _animcurve_posx_out_end = _animcurve_posx_in_end){
-	BE_AUDIO.audio_mode = AUDIO_TRANSITION_TYPE.EMITTER_GAIN_TRANSITION;
-	BE_AUDIO.emitter = _emitter_in;
-	BE_AUDIO.emitter_out = _emitter_out;
-	BE_AUDIO.animcurve_id = _animcurve_id_in;
-	BE_AUDIO.animcurve_channel = _animcurve_channel_in;
-	BE_AUDIO.animcurve_id_out = _animcurve_id_out;
-	BE_AUDIO.animcurve_channel_out = _animcurve_channel_out;
-	BE_AUDIO.animcurve_speed = _animcurve_speed;
-	BE_AUDIO.animcurve_posx_start = _animcurve_posx_in_start;
-	BE_AUDIO.animcurve_posx_end = _animcurve_posx_in_end;
-	BE_AUDIO.animcurve_posx_start_out = _animcurve_posx_out_start;
-	BE_AUDIO.animcurve_posx_end_out = _animcurve_posx_out_end;
-	BE_AUDIO.is_playing = true;
+	
+	var _transition = {
+		audio_mode: AUDIO_TRANSITION_TYPE.EMITTER_GAIN_TRANSITION,
+		emitter: _emitter_in,
+		emitter_out: _emitter_out,
+		sound_index: undefined,
+		sound_index_out: undefined,
+		animcurve_id: _animcurve_id_in,
+		animcurve_channel: _animcurve_channel_in,
+		animcurve_speed: _animcurve_speed,
+		animcurve_posx_start: _animcurve_posx_in_start,
+		animcurve_posx_end: _animcurve_posx_in_end,
+		current_posx: _animcurve_posx_in_start,
+		animcurve_id_out: _animcurve_id_out,
+		animcurve_channel_out: _animcurve_channel_out,
+		animcurve_posx_start_out: _animcurve_posx_out_start,
+		animcurve_posx_end_out: _animcurve_posx_out_end,
+		current_posx_out: _animcurve_posx_out_start,
+		is_playing: true
+	}
+	
+	array_push(BE_AUDIO.transitions, _transition);
 }

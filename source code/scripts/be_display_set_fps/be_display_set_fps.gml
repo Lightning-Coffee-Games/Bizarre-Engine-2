@@ -5,13 +5,16 @@
 
 function be_display_set_fps(_value, _type = gamespeed_microseconds) {
 	
+	var _fps = abs(_value);
+	if (_fps == 0) _fps = display_get_frequency();
+	if (_fps <= 0) _fps = BE_PROJECT_BASE_FPS;
+	
 	if (_type == gamespeed_fps)
 		{
-			if (_value == 0) game_set_speed(abs(round(display_get_frequency())), _type) else game_set_speed(abs(round(_value)), _type);
+			game_set_speed(round(_fps), _type);
 		}
 	else
 		{
-			var _ms = ((_value == 0) ? (1 / display_get_frequency()) * 1000000 : (1 / _value) * 1000000);
-			game_set_speed(round(_ms), _type);
+			game_set_speed(round(1000000 / _fps), _type);
 		}
 }

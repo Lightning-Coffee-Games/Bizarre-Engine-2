@@ -3,6 +3,10 @@
 var _transition_speed, _transition_speed_alpha;
 _transition_speed = transition_speed * BE_DELTA;
 _transition_speed_alpha = transition_speed * BE_DELTA;
+transition_x_start = -transition_offset;
+transition_w_start = -transition_offset;
+transition_x_end = display_get_gui_width() + transition_offset;
+transition_w_end = display_get_gui_width() + transition_offset;
 
 switch (transition_state)
 	{

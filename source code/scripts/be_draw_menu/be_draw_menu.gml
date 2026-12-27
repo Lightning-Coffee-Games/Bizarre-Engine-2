@@ -19,27 +19,21 @@ function be_draw_menu(_text_x, _text_y, _text_display, _text_limit, _text_select
 	
 	var _txt_col, _txt_x_select;
 	
-	if is_array(_text_display)
+	for (var _i = 0; _i <= _text_limit; _i++)
 		{
-			for (var _i = 0; _i <= _text_limit; _i++)
+			if (_i == _text_selected)
 				{
-					if (_i == _text_selected)
-						{
-							_txt_col = _text_color_selected;
-							_txt_x_select = _text_selected_xsep;
-						}
-					else
-						{
-							_txt_col = _text_color;
-							_txt_x_select = 0;
-						}
-					
-					if (_text_use_shadow)
-						{
-							draw_text_color(_text_x + _txt_x_select + _text_shadow_sep_x, _text_y + (_text_ysep * _i) + _text_shadow_sep_y, string(_text_display[_i]), _text_shadow_color, _text_shadow_color, _text_shadow_color, _text_shadow_color, _text_alpha);
-						}
-					
-					draw_text_color(_text_x + _txt_x_select, _text_y + (_text_ysep * _i), string(_text_display[_i]), _txt_col, _txt_col, _txt_col, _txt_col, _text_alpha);
+					_txt_col = _text_color_selected;
+					_txt_x_select = _text_selected_xsep;
 				}
+			else
+				{
+					_txt_col = _text_color;
+					_txt_x_select = 0;
+				}
+			
+			if (_text_use_shadow) draw_text_color(_text_x + _txt_x_select + _text_shadow_sep_x, _text_y + (_text_ysep * _i) + _text_shadow_sep_y, string(_text_display[_i]), _text_shadow_color, _text_shadow_color, _text_shadow_color, _text_shadow_color, _text_alpha);
+			
+			draw_text_color(_text_x + _txt_x_select, _text_y + (_text_ysep * _i), string(_text_display[_i]), _txt_col, _txt_col, _txt_col, _txt_col, _text_alpha);
 		}
 }

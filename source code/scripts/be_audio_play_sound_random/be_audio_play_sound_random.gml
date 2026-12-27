@@ -14,8 +14,7 @@ function be_audio_play_sound_random(_emitter, _pitch_value = 1, _pitch_distance 
 	if (_sound_randomize) randomize();
 	
 	var _random_val = random_range(-_pitch_distance, _pitch_distance) + _pitch_value;
+	audio_emitter_pitch(_emitter, _random_val);
 	
 	if (_sound_play) audio_play_sound_on(_emitter, _sound_index, _sound_loop, _sound_priority);
-
-	audio_emitter_pitch(_emitter, _random_val);
 }

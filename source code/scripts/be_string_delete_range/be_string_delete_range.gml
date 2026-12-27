@@ -1,4 +1,4 @@
-/// @description						Delete a text range using tags, for example "Hello <World, how are you?>", setting tags < > whis will return only "Hello".
+/// @description						Delete a text range using tags, for example "Hello <World, how are you>?", by setting tags "<" and ">" whis will return only "Hello?".
 /// @param {String}						_text								Incoming text.
 /// @param {String}						_tag_start							Opening tag for start range.
 /// @param {String}						_tag_end							Closing tag for end range.
@@ -15,7 +15,7 @@ function be_string_delete_tag(_text, _tag_start, _tag_end, _trim_start = true, _
 	        _pos_start = string_pos(_tag_start, _text);
 	        if (_pos_start <= 0) break;
 			
-	        _pos_end = string_pos(_tag_end, _text);
+	        _pos_end = string_pos_ext(_tag_end, _text, _pos_start);
 	        if (_pos_end <= 0) break;
 			
 	        var _after_end = _pos_end + string_length(_tag_end);

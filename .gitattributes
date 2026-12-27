@@ -1,4 +1,4 @@
 *.yy linguist-vendored
-*.ypp linguist-vendored
+*.yyp linguist-vendored
 *.nsi linguist-vendored
 *.cpp linguist-vendored

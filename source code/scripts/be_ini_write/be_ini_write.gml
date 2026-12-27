@@ -9,15 +9,15 @@
 
 function be_ini_write(_file, _is_real_value, _set_to_section, _set_to_key, _set_value) {
 	
-	ini_open(_file)
+	ini_open(_file);
 	
 	if (_is_real_value)
 		{
-			ini_write_real(_set_to_section, _set_to_key, _set_value)
+			ini_write_real(_set_to_section, _set_to_key, _set_value);
 		}
 	else
 		{
-			ini_write_string(_set_to_section, _set_to_key, _set_value)
+			ini_write_string(_set_to_section, _set_to_key, _set_value);
 		}
 	
 	ini_close();
